@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:46:53.681Z",
+  "generated_at": "2026-12-07T19:50:26.773Z",
   "instances": [
     {
       "id": "127903-xyz",
       "name": "127903.xyz",
       "url": "https://127903.xyz",
-      "checked_at": "2026-12-06T15:45:31.347Z",
+      "checked_at": "2026-12-07T19:48:36.461Z",
       "country": null,
       "languages": [
         {
@@ -188,7 +188,7 @@
       "id": "165-22-210-69-5111",
       "name": "165.22.210.69:5111",
       "url": "http://165.22.210.69:5111",
-      "checked_at": "2026-12-06T15:45:31.348Z",
+      "checked_at": "2026-12-07T19:48:36.463Z",
       "country": {
         "code": "IN",
         "name": "India",
@@ -232,7 +232,7 @@
       "id": "186-248-219-194-5001",
       "name": "186.248.219.194:5001",
       "url": "http://186.248.219.194:5001",
-      "checked_at": "2026-12-06T15:45:33.763Z",
+      "checked_at": "2026-12-07T19:48:38.936Z",
       "country": {
         "code": "BR",
         "name": "Brazil",
@@ -315,7 +315,7 @@
       "id": "adminforge",
       "name": "adminForge",
       "url": "https://translate.adminforge.de",
-      "checked_at": "2026-12-06T15:45:34.350Z",
+      "checked_at": "2026-12-07T19:48:39.659Z",
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -3143,7 +3143,7 @@
       "id": "api-ml-translate-cider-sh",
       "name": "api-ml-translate.cider.sh",
       "url": "https://api-ml-translate.cider.sh",
-      "checked_at": "2026-12-06T15:45:35.863Z",
+      "checked_at": "2026-12-07T19:48:40.605Z",
       "country": null,
       "languages": [
         {
@@ -5965,7 +5965,7 @@
       "id": "cryptimg-directappli-com",
       "name": "cryptimg.directappli.com",
       "url": "https://cryptimg.directappli.com",
-      "checked_at": "2026-12-06T15:45:36.378Z",
+      "checked_at": "2026-12-07T19:48:42.026Z",
       "country": null,
       "languages": [
         {
@@ -8787,7 +8787,7 @@
       "id": "demo1-libretranslate-lntechnology-co-th",
       "name": "demo1-libretranslate.lntechnology.co.th",
       "url": "https://demo1-libretranslate.lntechnology.co.th",
-      "checked_at": "2026-12-06T15:45:38.805Z",
+      "checked_at": "2026-12-07T19:48:43.929Z",
       "country": null,
       "languages": [
         {
@@ -8825,7 +8825,7 @@
       "id": "dialect",
       "name": "Dialect",
       "url": "https://lt.dialectapp.org",
-      "checked_at": "2026-12-06T15:45:43.953Z",
+      "checked_at": "2026-12-07T19:48:49.440Z",
       "country": null,
       "languages": [
         {
@@ -11392,7 +11392,7 @@
       "id": "funnel4-ghost-tint-ts-net-8443",
       "name": "funnel4.ghost-tint.ts.net:8443",
       "url": "https://funnel4.ghost-tint.ts.net:8443",
-      "checked_at": "2026-12-06T15:45:50.535Z",
+      "checked_at": "2026-12-07T19:48:56.584Z",
       "country": {
         "code": "US",
         "name": "United States",
@@ -11492,7 +11492,7 @@
       "id": "lecturescribes-net",
       "name": "lecturescribes.net",
       "url": "https://lecturescribes.net",
-      "checked_at": "2026-12-06T15:45:53.056Z",
+      "checked_at": "2026-12-07T19:48:58.793Z",
       "country": {
         "code": "US",
         "name": "United States",
@@ -14215,7 +14215,7 @@
       "id": "libretranslate-bolha-tools",
       "name": "libretranslate.bolha.tools",
       "url": "https://libretranslate.bolha.tools",
-      "checked_at": "2026-12-06T15:45:53.356Z",
+      "checked_at": "2026-12-07T19:49:00.056Z",
       "country": {
         "code": "CA",
         "name": "Canada",
@@ -17043,7 +17043,7 @@
       "id": "libretranslate-ideedusiecle-com",
       "name": "libretranslate.ideedusiecle.com",
       "url": "https://libretranslate.ideedusiecle.com",
-      "checked_at": "2026-12-06T15:45:56.173Z",
+      "checked_at": "2026-12-07T19:49:03.785Z",
       "country": null,
       "languages": [
         {
@@ -17081,7 +17081,7 @@
       "id": "mrwe-de",
       "name": "mrwe.de",
       "url": "https://mrwe.de",
-      "checked_at": "2026-12-06T15:45:57.411Z",
+      "checked_at": "2026-12-07T19:49:05.463Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -19909,7 +19909,7 @@
       "id": "opentranslate-devol-it",
       "name": "opentranslate.devol.it",
       "url": "https://opentranslate.devol.it",
-      "checked_at": "2026-12-06T15:45:59.497Z",
+      "checked_at": "2026-12-07T19:49:08.063Z",
       "country": {
         "code": "FI",
         "name": "Finland",
@@ -20172,7 +20172,7 @@
       "id": "osnabrueck",
       "name": "University of Osnabrück",
       "url": "https://translate.virtuos.uni-osnabrueck.de",
-      "checked_at": "2026-12-06T15:46:01.358Z",
+      "checked_at": "2026-12-07T19:49:11.555Z",
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -22982,25 +22982,15 @@
           ]
         }
       ],
-      "files_translation": true,
-      "supported_files": [
-        ".docx",
-        ".epub",
-        ".html",
-        ".odp",
-        ".odt",
-        ".pdf",
-        ".pptx",
-        ".srt",
-        ".txt"
-      ],
-      "character_limit": -1
+      "files_translation": null,
+      "supported_files": [],
+      "character_limit": null
     },
     {
       "id": "sans-nuage",
       "name": "Sans Nuage",
       "url": "https://traduire.sans-nuage.fr",
-      "checked_at": "2026-12-06T15:46:04.281Z",
+      "checked_at": "2026-12-07T19:49:33.473Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -23188,7 +23178,7 @@
       "id": "tr-asturias-red",
       "name": "tr.asturias.red",
       "url": "https://tr.asturias.red",
-      "checked_at": "2026-12-06T15:46:27.509Z",
+      "checked_at": "2026-12-07T19:49:40.610Z",
       "country": {
         "code": "ES",
         "name": "Spain",
@@ -26016,7 +26006,7 @@
       "id": "tr-doufei-eu-org",
       "name": "tr.doufei.eu.org",
       "url": "https://tr.doufei.eu.org",
-      "checked_at": "2026-12-06T15:46:28.354Z",
+      "checked_at": "2026-12-07T19:49:43.443Z",
       "country": {
         "code": "US",
         "name": "United States",
@@ -26050,7 +26040,7 @@
       "id": "traduzioni-serviziliberi-it",
       "name": "traduzioni.serviziliberi.it",
       "url": "https://traduzioni.serviziliberi.it",
-      "checked_at": "2026-12-06T15:46:29.787Z",
+      "checked_at": "2026-12-07T19:49:46.669Z",
       "country": {
         "code": "IT",
         "name": "Italy",
@@ -28175,7 +28165,7 @@
       "id": "translate-3speak-tv",
       "name": "translate.3speak.tv",
       "url": "https://translate.3speak.tv",
-      "checked_at": "2026-12-06T15:46:31.718Z",
+      "checked_at": "2026-12-07T19:49:47.725Z",
       "country": {
         "code": "US",
         "name": "United States",
@@ -28713,7 +28703,7 @@
       "id": "translate-blueva-net",
       "name": "translate.blueva.net",
       "url": "https://translate.blueva.net",
-      "checked_at": "2026-12-06T15:46:32.082Z",
+      "checked_at": "2026-12-07T19:49:49.626Z",
       "country": null,
       "languages": [
         {
@@ -31430,7 +31420,7 @@
       "id": "translate-cls-ru-nl",
       "name": "translate.cls.ru.nl",
       "url": "https://translate.cls.ru.nl",
-      "checked_at": "2026-12-06T15:46:33.688Z",
+      "checked_at": "2026-12-07T19:49:52.167Z",
       "country": {
         "code": "NL",
         "name": "Netherlands",
@@ -31674,7 +31664,7 @@
       "id": "translate-daddelwerk-net",
       "name": "translate.daddelwerk.net",
       "url": "https://translate.daddelwerk.net",
-      "checked_at": "2026-12-06T15:46:34.452Z",
+      "checked_at": "2026-12-07T19:49:56.172Z",
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -34502,13 +34492,13 @@
       "id": "translate-dinosite-net",
       "name": "translate.dinosite.net",
       "url": "https://translate.dinosite.net",
-      "checked_at": "2026-12-06T15:46:35.683Z",
+      "checked_at": "2026-12-07T19:49:56.643Z",
       "country": {
         "code": "US",
         "name": "United States",
-        "ip": "129.213.28.98",
+        "ip": "129.146.24.47",
         "source": "https://country.is",
-        "checked_at": "2026-12-06T15:46:53.532Z"
+        "checked_at": "2026-12-07T19:50:26.347Z"
       },
       "languages": [
         {
@@ -37330,7 +37320,7 @@
       "id": "translate-direitosdigitais-pt",
       "name": "translate.direitosdigitais.pt",
       "url": "https://translate.direitosdigitais.pt",
-      "checked_at": "2026-12-06T15:46:36.312Z",
+      "checked_at": "2026-12-07T19:49:58.198Z",
       "country": {
         "code": "FI",
         "name": "Finland",
@@ -39333,7 +39323,7 @@
       "id": "translate-envs-net",
       "name": "translate.envs.net",
       "url": "https://translate.envs.net",
-      "checked_at": "2026-12-06T15:46:37.065Z",
+      "checked_at": "2026-12-07T19:50:02.020Z",
       "country": {
         "code": "FI",
         "name": "Finland",
@@ -42161,7 +42151,7 @@
       "id": "translate-filewave-com",
       "name": "translate.filewave.com",
       "url": "https://translate.filewave.com",
-      "checked_at": "2026-12-06T15:46:38.662Z",
+      "checked_at": "2026-12-07T19:50:02.499Z",
       "country": {
         "code": "US",
         "name": "United States",
@@ -44989,7 +44979,7 @@
       "id": "translate-hagocloud-com",
       "name": "translate.hagocloud.com",
       "url": "https://translate.hagocloud.com",
-      "checked_at": "2026-12-06T15:46:39.208Z",
+      "checked_at": "2026-12-07T19:50:04.524Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -45072,7 +45062,7 @@
       "id": "translate-ilabhub-atc-gr",
       "name": "translate.ilabhub.atc.gr",
       "url": "https://translate.ilabhub.atc.gr",
-      "checked_at": "2026-12-06T15:46:39.260Z",
+      "checked_at": "2026-12-07T19:50:08.270Z",
       "country": {
         "code": "FI",
         "name": "Finland",
@@ -47692,7 +47682,7 @@
       "id": "translate-libresoftware-cloud",
       "name": "translate.libresoftware.cloud",
       "url": "https://translate.libresoftware.cloud",
-      "checked_at": "2026-12-06T15:46:41.757Z",
+      "checked_at": "2026-12-07T19:50:09.616Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -47750,7 +47740,7 @@
       "id": "translate-mandello-com-br",
       "name": "translate.mandello.com.br",
       "url": "https://translate.mandello.com.br",
-      "checked_at": "2026-12-06T15:46:41.855Z",
+      "checked_at": "2026-12-07T19:50:11.239Z",
       "country": null,
       "languages": [
         {
@@ -50467,7 +50457,7 @@
       "id": "translate-multed-com",
       "name": "translate.multed.com",
       "url": "https://translate.multed.com",
-      "checked_at": "2026-12-06T15:46:42.071Z",
+      "checked_at": "2026-12-07T19:50:11.630Z",
       "country": {
         "code": "SE",
         "name": "Sweden",
@@ -50550,7 +50540,7 @@
       "id": "translate-myvoicecountscharitiesfoundation-org",
       "name": "translate.myvoicecountscharitiesfoundation.org",
       "url": "https://translate.myvoicecountscharitiesfoundation.org",
-      "checked_at": "2026-12-06T15:46:43.321Z",
+      "checked_at": "2026-12-07T19:50:12.864Z",
       "country": {
         "code": "US",
         "name": "United States",
@@ -50618,7 +50608,7 @@
       "id": "translate-ondocker-cynapsis-de",
       "name": "translate.ondocker.cynapsis.de",
       "url": "https://translate.ondocker.cynapsis.de",
-      "checked_at": "2026-12-06T15:46:43.799Z",
+      "checked_at": "2026-12-07T19:50:13.204Z",
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -53446,7 +53436,7 @@
       "id": "translate-orangc-net",
       "name": "translate.orangc.net",
       "url": "https://translate.orangc.net",
-      "checked_at": "2026-12-06T15:46:43.974Z",
+      "checked_at": "2026-12-07T19:50:16.135Z",
       "country": null,
       "languages": [
         {
@@ -56268,7 +56258,7 @@
       "id": "translate-peculiar-florist",
       "name": "translate.peculiar.florist",
       "url": "https://translate.peculiar.florist",
-      "checked_at": "2026-12-06T15:46:45.437Z",
+      "checked_at": "2026-12-07T19:50:17.494Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -59096,7 +59086,7 @@
       "id": "translate-retzo-net",
       "name": "translate.retzo.net",
       "url": "https://translate.retzo.net",
-      "checked_at": "2026-12-06T15:46:45.964Z",
+      "checked_at": "2026-12-07T19:50:17.744Z",
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -59140,7 +59130,7 @@
       "id": "translate-sendbazar-net",
       "name": "translate.sendbazar.net",
       "url": "https://translate.sendbazar.net",
-      "checked_at": "2026-12-06T15:46:46.177Z",
+      "checked_at": "2026-12-07T19:50:18.127Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -59208,7 +59198,7 @@
       "id": "translate-splidex-com",
       "name": "translate.splidex.com",
       "url": "https://translate.splidex.com",
-      "checked_at": "2026-12-06T15:46:47.465Z",
+      "checked_at": "2026-12-07T19:50:19.850Z",
       "country": null,
       "languages": [
         {
@@ -62030,13 +62020,13 @@
       "id": "translate-tedomum-fr",
       "name": "translate.tedomum.fr",
       "url": "https://translate.tedomum.fr",
-      "checked_at": "2026-12-06T15:46:47.987Z",
+      "checked_at": "2026-12-07T19:50:20.390Z",
       "country": {
         "code": "FR",
         "name": "France",
-        "ip": "163.172.185.142",
+        "ip": "51.159.189.74",
         "source": "https://country.is",
-        "checked_at": "2026-12-05T15:45:43.804Z"
+        "checked_at": "2026-12-07T19:50:26.347Z"
       },
       "languages": [
         {
@@ -64858,7 +64848,7 @@
       "id": "translate-tedomum-net",
       "name": "translate.tedomum.net",
       "url": "https://translate.tedomum.net",
-      "checked_at": "2026-12-06T15:46:49.548Z",
+      "checked_at": "2026-12-07T19:50:20.648Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -67686,7 +67676,7 @@
       "id": "translate-vnuchkov-su",
       "name": "translate.vnuchkov.su",
       "url": "https://translate.vnuchkov.su",
-      "checked_at": "2026-12-06T15:46:50.643Z",
+      "checked_at": "2026-12-07T19:50:22.607Z",
       "country": {
         "code": "RU",
         "name": "Russia",
@@ -70514,7 +70504,7 @@
       "id": "translate-wasyaco-com",
       "name": "translate.wasyaco.com",
       "url": "https://translate.wasyaco.com",
-      "checked_at": "2026-12-06T15:46:50.886Z",
+      "checked_at": "2026-12-07T19:50:23.826Z",
       "country": {
         "code": "US",
         "name": "United States",
