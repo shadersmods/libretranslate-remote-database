@@ -1,0 +1,996 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-11T23:42:23.809Z",
+  "instances": [
+    {
+      "id": "127903-xyz",
+      "url": "https://127903.xyz",
+      "checked_at": "2026-12-11T23:40:25.722Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 10,
+      "translation_http_status": 200
+    },
+    {
+      "id": "157-230-255-151-8085",
+      "url": "http://157.230.255.151:8085",
+      "checked_at": "2026-12-11T23:40:25.723Z",
+      "offline_since": null,
+      "down_check": {
+        "policy": "connection-refused-v1",
+        "primary": {
+          "health": {
+            "http_status": null,
+            "resolved_ip": "157.230.255.151",
+            "latency_ms": 10002,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "languages": {
+            "http_status": null,
+            "resolved_ip": "157.230.255.151",
+            "latency_ms": 10004,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "settings": {
+            "http_status": null,
+            "resolved_ip": "157.230.255.151",
+            "latency_ms": 10003,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "homepage": {
+            "http_status": null,
+            "resolved_ip": "157.230.255.151",
+            "latency_ms": 10003,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          }
+        },
+        "confirmation": {
+          "http_status": null,
+          "resolved_ip": "157.230.255.151",
+          "latency_ms": 15001,
+          "error": "timeout",
+          "error_code": "ETIMEDOUT",
+          "error_stage": "request"
+        }
+      },
+      "availability_reason": "No HTTP response before the request deadline",
+      "availability": "unreachable",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "165-22-210-69-5111",
+      "url": "http://165.22.210.69:5111",
+      "checked_at": "2026-12-11T23:40:25.724Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 2,
+      "translation_http_status": 200
+    },
+    {
+      "id": "186-248-219-194-5001",
+      "url": "http://186.248.219.194:5001",
+      "checked_at": "2026-12-11T23:40:28.049Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 5,
+      "translation_http_status": 200
+    },
+    {
+      "id": "adminforge",
+      "url": "https://translate.adminforge.de",
+      "checked_at": "2026-12-11T23:40:28.586Z",
+      "offline_since": null,
+      "down_check": {
+        "policy": "connection-refused-v1",
+        "primary": {
+          "health": {
+            "http_status": null,
+            "resolved_ip": "159.69.72.33",
+            "latency_ms": 10004,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "languages": {
+            "http_status": null,
+            "resolved_ip": "159.69.72.33",
+            "latency_ms": 10003,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "settings": {
+            "http_status": null,
+            "resolved_ip": "159.69.72.33",
+            "latency_ms": 10000,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "homepage": {
+            "http_status": null,
+            "resolved_ip": "159.69.72.33",
+            "latency_ms": 10001,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          }
+        },
+        "confirmation": {
+          "http_status": null,
+          "resolved_ip": "2a01:4f8:231:1726::33",
+          "latency_ms": 2,
+          "error": "connection_error",
+          "error_code": "ENETUNREACH",
+          "error_stage": "request"
+        }
+      },
+      "availability_reason": "IPv6 route unavailable from this checker",
+      "availability": "unreachable",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "api-ml-translate-cider-sh",
+      "url": "https://api-ml-translate.cider.sh",
+      "checked_at": "2026-12-11T23:40:29.625Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "cryptimg-directappli-com",
+      "url": "https://cryptimg.directappli.com",
+      "checked_at": "2026-12-11T23:40:30.640Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "cutie-dating",
+      "url": "https://translate.cutie.dating",
+      "checked_at": "2026-12-11T23:40:32.751Z",
+      "offline_since": null,
+      "down_check": {
+        "policy": "connection-refused-v1",
+        "primary": {
+          "health": {
+            "http_status": null,
+            "resolved_ip": "109.230.238.120",
+            "latency_ms": 10001,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "languages": {
+            "http_status": null,
+            "resolved_ip": "109.230.238.120",
+            "latency_ms": 10003,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "settings": {
+            "http_status": null,
+            "resolved_ip": "109.230.238.120",
+            "latency_ms": 10002,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "homepage": {
+            "http_status": null,
+            "resolved_ip": "109.230.238.120",
+            "latency_ms": 10001,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          }
+        },
+        "confirmation": {
+          "http_status": null,
+          "resolved_ip": "109.230.238.120",
+          "latency_ms": 15000,
+          "error": "timeout",
+          "error_code": "ETIMEDOUT",
+          "error_stage": "request"
+        }
+      },
+      "availability_reason": "No HTTP response before the request deadline",
+      "availability": "unreachable",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "demo1-libretranslate-lntechnology-co-th",
+      "url": "https://demo1-libretranslate.lntechnology.co.th",
+      "checked_at": "2026-12-11T23:41:10.599Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 2,
+      "translation_http_status": 200
+    },
+    {
+      "id": "dialect",
+      "url": "https://lt.dialectapp.org",
+      "checked_at": "2026-12-11T23:41:15.919Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "displ",
+      "url": "https://libretranslate.dev.displ.eu",
+      "checked_at": "2026-12-11T23:41:18.322Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": "HTTP 503; API check incomplete",
+      "availability": "degraded",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "fedilab",
+      "url": "https://translate.fedilab.app",
+      "checked_at": "2026-12-11T23:41:20.115Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": "HTTP 403; API check incomplete",
+      "availability": "degraded",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "fluffynet",
+      "url": "https://translate.fluffynet.dev",
+      "checked_at": "2026-12-11T23:41:21.708Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": "HTTP 525; API check incomplete",
+      "availability": "degraded",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "funnel4-ghost-tint-ts-net-8443",
+      "url": "https://funnel4.ghost-tint.ts.net:8443",
+      "checked_at": "2026-12-11T23:41:22.738Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 6,
+      "translation_http_status": 200
+    },
+    {
+      "id": "lecturescribes-net",
+      "url": "https://lecturescribes.net",
+      "checked_at": "2026-12-11T23:41:22.975Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 49,
+      "translation_http_status": 200
+    },
+    {
+      "id": "libretranslate-bolha-tools",
+      "url": "https://libretranslate.bolha.tools",
+      "checked_at": "2026-12-11T23:41:23.821Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "libretranslate-com",
+      "url": "https://libretranslate.com",
+      "checked_at": "2026-12-11T23:41:25.066Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "key_required",
+      "language_count": 51,
+      "translation_http_status": 400
+    },
+    {
+      "id": "libretranslate-ideedusiecle-com",
+      "url": "https://libretranslate.ideedusiecle.com",
+      "checked_at": "2026-12-11T23:41:25.526Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 2,
+      "translation_http_status": 200
+    },
+    {
+      "id": "mrwe-de",
+      "url": "https://mrwe.de",
+      "checked_at": "2026-12-11T23:41:26.018Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "opentranslate-devol-it",
+      "url": "https://opentranslate.devol.it",
+      "checked_at": "2026-12-11T23:41:27.386Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 13,
+      "translation_http_status": 200
+    },
+    {
+      "id": "osnabrueck",
+      "url": "https://translate.virtuos.uni-osnabrueck.de",
+      "checked_at": "2026-12-11T23:41:28.394Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": "HTTP responded; API check incomplete",
+      "availability": "degraded",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "sans-nuage",
+      "url": "https://traduire.sans-nuage.fr",
+      "checked_at": "2026-12-11T23:41:29.589Z",
+      "offline_since": null,
+      "down_check": {
+        "policy": "connection-refused-v1",
+        "primary": {
+          "health": {
+            "http_status": null,
+            "resolved_ip": "89.234.141.80",
+            "latency_ms": 10001,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "languages": {
+            "http_status": null,
+            "resolved_ip": "89.234.141.80",
+            "latency_ms": 10001,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "settings": {
+            "http_status": null,
+            "resolved_ip": "89.234.141.80",
+            "latency_ms": 10000,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          },
+          "homepage": {
+            "http_status": null,
+            "resolved_ip": "89.234.141.80",
+            "latency_ms": 10000,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
+            "error_stage": "request"
+          }
+        },
+        "confirmation": {
+          "http_status": null,
+          "resolved_ip": "2a00:5881:8100:1007::1",
+          "latency_ms": 2,
+          "error": "connection_error",
+          "error_code": "ENETUNREACH",
+          "error_stage": "request"
+        }
+      },
+      "availability_reason": "IPv6 route unavailable from this checker",
+      "availability": "unreachable",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "taketh-is",
+      "url": "https://taketh.is",
+      "checked_at": "2026-12-11T23:41:29.759Z",
+      "offline_since": null,
+      "down_check": {
+        "policy": "connection-refused-v1",
+        "primary": {
+          "health": {
+            "http_status": null,
+            "resolved_ip": "95.216.221.17",
+            "latency_ms": 420,
+            "error": "tls_error",
+            "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
+            "error_stage": "request"
+          },
+          "languages": {
+            "http_status": null,
+            "resolved_ip": "95.216.221.17",
+            "latency_ms": 256,
+            "error": "tls_error",
+            "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
+            "error_stage": "request"
+          },
+          "settings": {
+            "http_status": null,
+            "resolved_ip": "95.216.221.17",
+            "latency_ms": 263,
+            "error": "tls_error",
+            "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
+            "error_stage": "request"
+          },
+          "homepage": {
+            "http_status": null,
+            "resolved_ip": "95.216.221.17",
+            "latency_ms": 261,
+            "error": "tls_error",
+            "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
+            "error_stage": "request"
+          }
+        },
+        "confirmation": null
+      },
+      "availability_reason": "TLS certificate or handshake failure (ERR_TLS_CERT_ALTNAME_INVALID)",
+      "availability": "unreachable",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "tr-asturias-red",
+      "url": "https://tr.asturias.red",
+      "checked_at": "2026-12-11T23:41:30.960Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "tr-doufei-eu-org",
+      "url": "https://tr.doufei.eu.org",
+      "checked_at": "2026-12-11T23:41:33.451Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 2,
+      "translation_http_status": 200
+    },
+    {
+      "id": "tr-uomainfra-fi",
+      "url": "https://tr.uomainfra.fi",
+      "checked_at": "2026-12-11T23:41:34.747Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "rate_limited",
+      "language_count": 19,
+      "translation_http_status": 429
+    },
+    {
+      "id": "traduzioni-serviziliberi-it",
+      "url": "https://traduzioni.serviziliberi.it",
+      "checked_at": "2026-12-11T23:41:38.106Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 43,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-3speak-tv",
+      "url": "https://translate.3speak.tv",
+      "checked_at": "2026-12-11T23:41:42.675Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 20,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-blackwallgate-ipv64-net",
+      "url": "https://translate.blackwallgate.ipv64.net",
+      "checked_at": "2026-12-11T23:41:43.131Z",
+      "offline_since": null,
+      "down_check": {
+        "policy": "connection-refused-v1",
+        "primary": {
+          "health": {
+            "http_status": null,
+            "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
+            "latency_ms": 178,
+            "error": "connection_error",
+            "error_code": "ENETUNREACH",
+            "error_stage": "request"
+          },
+          "languages": {
+            "http_status": null,
+            "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
+            "latency_ms": 167,
+            "error": "connection_error",
+            "error_code": "ENETUNREACH",
+            "error_stage": "request"
+          },
+          "settings": {
+            "http_status": null,
+            "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
+            "latency_ms": 169,
+            "error": "connection_error",
+            "error_code": "ENETUNREACH",
+            "error_stage": "request"
+          },
+          "homepage": {
+            "http_status": null,
+            "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
+            "latency_ms": 179,
+            "error": "connection_error",
+            "error_code": "ENETUNREACH",
+            "error_stage": "request"
+          }
+        },
+        "confirmation": null
+      },
+      "availability_reason": "IPv6 route unavailable from this checker",
+      "availability": "unreachable",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "translate-blueva-net",
+      "url": "https://translate.blueva.net",
+      "checked_at": "2026-12-11T23:41:43.824Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 49,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-brothertec-eu",
+      "url": "https://translate.brothertec.eu",
+      "checked_at": "2026-12-11T23:41:46.424Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "key_required",
+      "language_count": 50,
+      "translation_http_status": 400
+    },
+    {
+      "id": "translate-cls-ru-nl",
+      "url": "https://translate.cls.ru.nl",
+      "checked_at": "2026-12-11T23:41:48.517Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 12,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-cornelcaba-com",
+      "url": "https://translate.cornelcaba.com",
+      "checked_at": "2026-12-11T23:41:52.831Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "key_required",
+      "language_count": 2,
+      "translation_http_status": 400
+    },
+    {
+      "id": "translate-daddelwerk-net",
+      "url": "https://translate.daddelwerk.net",
+      "checked_at": "2026-12-11T23:41:55.777Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-dinosite-net",
+      "url": "https://translate.dinosite.net",
+      "checked_at": "2026-12-11T23:41:57.985Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-direitosdigitais-pt",
+      "url": "https://translate.direitosdigitais.pt",
+      "checked_at": "2026-12-11T23:41:59.152Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 49,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-ecotec-gp",
+      "url": "https://translate.ecotec.gp",
+      "checked_at": "2026-12-11T23:42:02.371Z",
+      "offline_since": null,
+      "down_check": {
+        "policy": "connection-refused-v1",
+        "primary": {
+          "health": {
+            "http_status": null,
+            "resolved_ip": null,
+            "latency_ms": 240,
+            "error": "dns_error",
+            "error_code": "ENOTFOUND",
+            "error_stage": "dns"
+          },
+          "languages": {
+            "http_status": null,
+            "resolved_ip": null,
+            "latency_ms": 247,
+            "error": "dns_error",
+            "error_code": "ENOTFOUND",
+            "error_stage": "dns"
+          },
+          "settings": {
+            "http_status": null,
+            "resolved_ip": null,
+            "latency_ms": 321,
+            "error": "dns_error",
+            "error_code": "ENOTFOUND",
+            "error_stage": "dns"
+          },
+          "homepage": {
+            "http_status": null,
+            "resolved_ip": null,
+            "latency_ms": 244,
+            "error": "dns_error",
+            "error_code": "ENOTFOUND",
+            "error_stage": "dns"
+          }
+        },
+        "confirmation": {
+          "http_status": null,
+          "resolved_ip": null,
+          "latency_ms": 240,
+          "error": "dns_error",
+          "error_code": "ENOTFOUND",
+          "error_stage": "dns"
+        }
+      },
+      "availability_reason": "DNS resolution failed on this checker (ENOTFOUND)",
+      "availability": "unreachable",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "translate-envs-net",
+      "url": "https://translate.envs.net",
+      "checked_at": "2026-12-11T23:42:02.588Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-filewave-com",
+      "url": "https://translate.filewave.com",
+      "checked_at": "2026-12-11T23:42:04.940Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-geobon-org",
+      "url": "https://translate.geobon.org",
+      "checked_at": "2026-12-11T23:42:05.517Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "key_required",
+      "language_count": 50,
+      "translation_http_status": 400
+    },
+    {
+      "id": "translate-hagocloud-com",
+      "url": "https://translate.hagocloud.com",
+      "checked_at": "2026-12-11T23:42:05.664Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 5,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-ignifi-eu",
+      "url": "https://translate.ignifi.eu",
+      "checked_at": "2026-12-11T23:42:06.162Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "key_required",
+      "language_count": 6,
+      "translation_http_status": 400
+    },
+    {
+      "id": "translate-ilabhub-atc-gr",
+      "url": "https://translate.ilabhub.atc.gr",
+      "checked_at": "2026-12-11T23:42:08.205Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 48,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-libregalaxy-org",
+      "url": "https://translate.libregalaxy.org",
+      "checked_at": "2026-12-11T23:42:09.499Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": "HTTP 404; API check incomplete",
+      "availability": "degraded",
+      "api_access": "unverified",
+      "language_count": 0,
+      "translation_http_status": null
+    },
+    {
+      "id": "translate-libresoftware-cloud",
+      "url": "https://translate.libresoftware.cloud",
+      "checked_at": "2026-12-11T23:42:10.200Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 4,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-mandello-com-br",
+      "url": "https://translate.mandello.com.br",
+      "checked_at": "2026-12-11T23:42:11.422Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 49,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-multed-com",
+      "url": "https://translate.multed.com",
+      "checked_at": "2026-12-11T23:42:11.593Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 5,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-myvoicecountscharitiesfoundation-org",
+      "url": "https://translate.myvoicecountscharitiesfoundation.org",
+      "checked_at": "2026-12-11T23:42:13.107Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 4,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-ondocker-cynapsis-de",
+      "url": "https://translate.ondocker.cynapsis.de",
+      "checked_at": "2026-12-11T23:42:13.135Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-orangc-net",
+      "url": "https://translate.orangc.net",
+      "checked_at": "2026-12-11T23:42:14.529Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-peculiar-florist",
+      "url": "https://translate.peculiar.florist",
+      "checked_at": "2026-12-11T23:42:14.983Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-retzo-net",
+      "url": "https://translate.retzo.net",
+      "checked_at": "2026-12-11T23:42:15.863Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 2,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-sendbazar-net",
+      "url": "https://translate.sendbazar.net",
+      "checked_at": "2026-12-11T23:42:16.842Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 4,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-splidex-com",
+      "url": "https://translate.splidex.com",
+      "checked_at": "2026-12-11T23:42:17.073Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-tedomum-fr",
+      "url": "https://translate.tedomum.fr",
+      "checked_at": "2026-12-11T23:42:18.476Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-tedomum-net",
+      "url": "https://translate.tedomum.net",
+      "checked_at": "2026-12-11T23:42:18.918Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-vnuchkov-su",
+      "url": "https://translate.vnuchkov.su",
+      "checked_at": "2026-12-11T23:42:19.941Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 50,
+      "translation_http_status": 200
+    },
+    {
+      "id": "translate-wasyaco-com",
+      "url": "https://translate.wasyaco.com",
+      "checked_at": "2026-12-11T23:42:21.302Z",
+      "offline_since": null,
+      "down_check": null,
+      "availability_reason": null,
+      "availability": "online",
+      "api_access": "open",
+      "language_count": 4,
+      "translation_http_status": 200
+    }
+  ]
+}
