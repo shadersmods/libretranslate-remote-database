@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T22:24:14.375Z",
+  "generated_at": "2026-12-13T21:52:34.272Z",
   "instances": [
     {
       "id": "127903-xyz",
       "name": "127903.xyz",
       "url": "https://127903.xyz",
-      "checked_at": "2026-12-12T22:21:56.441Z",
+      "checked_at": "2026-12-13T21:50:18.560Z",
       "country": null,
       "languages": [
         {
@@ -188,7 +188,7 @@
       "id": "165-22-210-69-5111",
       "name": "165.22.210.69:5111",
       "url": "http://165.22.210.69:5111",
-      "checked_at": "2026-12-12T22:21:56.442Z",
+      "checked_at": "2026-12-13T21:50:18.561Z",
       "country": {
         "code": "IN",
         "name": "India",
@@ -232,7 +232,7 @@
       "id": "adminforge",
       "name": "adminForge",
       "url": "https://translate.adminforge.de",
-      "checked_at": "2026-12-12T22:21:59.056Z",
+      "checked_at": "2026-12-13T21:50:21.248Z",
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -3060,7 +3060,7 @@
       "id": "api-ml-translate-cider-sh",
       "name": "api-ml-translate.cider.sh",
       "url": "https://api-ml-translate.cider.sh",
-      "checked_at": "2026-12-12T22:22:02.086Z",
+      "checked_at": "2026-12-13T21:50:24.542Z",
       "country": null,
       "languages": [
         {
@@ -5882,7 +5882,7 @@
       "id": "cryptimg-directappli-com",
       "name": "cryptimg.directappli.com",
       "url": "https://cryptimg.directappli.com",
-      "checked_at": "2026-12-12T22:22:03.022Z",
+      "checked_at": "2026-12-13T21:50:25.548Z",
       "country": null,
       "languages": [
         {
@@ -8704,7 +8704,7 @@
       "id": "demo1-libretranslate-lntechnology-co-th",
       "name": "demo1-libretranslate.lntechnology.co.th",
       "url": "https://demo1-libretranslate.lntechnology.co.th",
-      "checked_at": "2026-12-12T22:22:53.447Z",
+      "checked_at": "2026-12-13T21:50:39.243Z",
       "country": null,
       "languages": [
         {
@@ -8742,7 +8742,7 @@
       "id": "dialect",
       "name": "Dialect",
       "url": "https://lt.dialectapp.org",
-      "checked_at": "2026-12-12T22:22:55.302Z",
+      "checked_at": "2026-12-13T21:50:41.662Z",
       "country": null,
       "languages": [
         {
@@ -11309,13 +11309,13 @@
       "id": "funnel4-ghost-tint-ts-net-8443",
       "name": "funnel4.ghost-tint.ts.net:8443",
       "url": "https://funnel4.ghost-tint.ts.net:8443",
-      "checked_at": "2026-12-12T22:23:00.359Z",
+      "checked_at": "2026-12-13T21:50:50.934Z",
       "country": {
         "code": "US",
         "name": "United States",
-        "ip": "208.111.34.11",
+        "ip": "208.111.35.209",
         "source": "https://country.is",
-        "checked_at": "2026-12-12T22:24:14.104Z"
+        "checked_at": "2026-12-13T21:52:34.065Z"
       },
       "languages": [
         {
@@ -11409,7 +11409,7 @@
       "id": "lecturescribes-net",
       "name": "lecturescribes.net",
       "url": "https://lecturescribes.net",
-      "checked_at": "2026-12-12T22:23:01.714Z",
+      "checked_at": "2026-12-13T21:50:52.851Z",
       "country": {
         "code": "US",
         "name": "United States",
@@ -14132,7 +14132,7 @@
       "id": "libretranslate-bolha-tools",
       "name": "libretranslate.bolha.tools",
       "url": "https://libretranslate.bolha.tools",
-      "checked_at": "2026-12-12T22:23:02.678Z",
+      "checked_at": "2026-12-13T21:50:54.671Z",
       "country": {
         "code": "CA",
         "name": "Canada",
@@ -16960,7 +16960,7 @@
       "id": "libretranslate-ideedusiecle-com",
       "name": "libretranslate.ideedusiecle.com",
       "url": "https://libretranslate.ideedusiecle.com",
-      "checked_at": "2026-12-12T22:23:03.419Z",
+      "checked_at": "2026-12-13T21:50:59.687Z",
       "country": null,
       "languages": [
         {
@@ -16998,7 +16998,7 @@
       "id": "mrwe-de",
       "name": "mrwe.de",
       "url": "https://mrwe.de",
-      "checked_at": "2026-12-12T22:23:04.598Z",
+      "checked_at": "2026-12-13T21:51:01.454Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -19826,7 +19826,7 @@
       "id": "opentranslate-devol-it",
       "name": "opentranslate.devol.it",
       "url": "https://opentranslate.devol.it",
-      "checked_at": "2026-12-12T22:23:05.223Z",
+      "checked_at": "2026-12-13T21:51:04.656Z",
       "country": {
         "code": "FI",
         "name": "Finland",
@@ -20089,7 +20089,7 @@
       "id": "tr-asturias-red",
       "name": "tr.asturias.red",
       "url": "https://tr.asturias.red",
-      "checked_at": "2026-12-12T22:23:10.031Z",
+      "checked_at": "2026-12-13T21:51:18.887Z",
       "country": {
         "code": "ES",
         "name": "Spain",
@@ -22917,7 +22917,7 @@
       "id": "tr-doufei-eu-org",
       "name": "tr.doufei.eu.org",
       "url": "https://tr.doufei.eu.org",
-      "checked_at": "2026-12-12T22:23:13.375Z",
+      "checked_at": "2026-12-13T21:51:22.101Z",
       "country": {
         "code": "US",
         "name": "United States",
@@ -22951,7 +22951,7 @@
       "id": "traduzioni-serviziliberi-it",
       "name": "traduzioni.serviziliberi.it",
       "url": "https://traduzioni.serviziliberi.it",
-      "checked_at": "2026-12-12T22:23:17.628Z",
+      "checked_at": "2026-12-13T21:51:26.485Z",
       "country": {
         "code": "IT",
         "name": "Italy",
@@ -25076,7 +25076,7 @@
       "id": "translate-3speak-tv",
       "name": "translate.3speak.tv",
       "url": "https://translate.3speak.tv",
-      "checked_at": "2026-12-12T22:23:24.292Z",
+      "checked_at": "2026-12-13T21:51:29.690Z",
       "country": {
         "code": "US",
         "name": "United States",
@@ -25614,7 +25614,7 @@
       "id": "translate-blueva-net",
       "name": "translate.blueva.net",
       "url": "https://translate.blueva.net",
-      "checked_at": "2026-12-12T22:23:26.628Z",
+      "checked_at": "2026-12-13T21:51:31.172Z",
       "country": null,
       "languages": [
         {
@@ -28328,254 +28328,10 @@
       "character_limit": -1
     },
     {
-      "id": "translate-cls-ru-nl",
-      "name": "translate.cls.ru.nl",
-      "url": "https://translate.cls.ru.nl",
-      "checked_at": "2026-12-12T22:23:31.962Z",
-      "country": {
-        "code": "NL",
-        "name": "Netherlands",
-        "ip": "131.174.114.240",
-        "source": "https://country.is",
-        "checked_at": "2026-11-16T14:34:12.081Z"
-      },
-      "languages": [
-        {
-          "code": "de",
-          "name": "German",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        },
-        {
-          "code": "el",
-          "name": "Greek",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        },
-        {
-          "code": "en",
-          "name": "English",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        },
-        {
-          "code": "es",
-          "name": "Spanish",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        },
-        {
-          "code": "fr",
-          "name": "French",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        },
-        {
-          "code": "it",
-          "name": "Italian",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        },
-        {
-          "code": "ja",
-          "name": "Japanese",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        },
-        {
-          "code": "nl",
-          "name": "Dutch",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        },
-        {
-          "code": "pt",
-          "name": "Portuguese",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        },
-        {
-          "code": "ru",
-          "name": "Russian",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        },
-        {
-          "code": "uk",
-          "name": "Ukrainian",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        },
-        {
-          "code": "zh-Hans",
-          "name": "Chinese",
-          "targets": [
-            "de",
-            "el",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "nl",
-            "pt",
-            "ru",
-            "uk",
-            "zh-Hans"
-          ]
-        }
-      ],
-      "files_translation": true,
-      "supported_files": [
-        ".docx",
-        ".epub",
-        ".html",
-        ".odp",
-        ".odt",
-        ".pdf",
-        ".pptx",
-        ".srt",
-        ".txt"
-      ],
-      "character_limit": 1000
-    },
-    {
       "id": "translate-daddelwerk-net",
       "name": "translate.daddelwerk.net",
       "url": "https://translate.daddelwerk.net",
-      "checked_at": "2026-12-12T22:23:40.626Z",
+      "checked_at": "2026-12-13T21:51:52.729Z",
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -31403,13 +31159,13 @@
       "id": "translate-dinosite-net",
       "name": "translate.dinosite.net",
       "url": "https://translate.dinosite.net",
-      "checked_at": "2026-12-12T22:23:43.972Z",
+      "checked_at": "2026-12-13T21:51:56.230Z",
       "country": {
         "code": "US",
         "name": "United States",
-        "ip": "129.213.28.98",
+        "ip": "74.91.112.169",
         "source": "https://country.is",
-        "checked_at": "2026-12-12T22:24:14.104Z"
+        "checked_at": "2026-12-13T21:52:34.065Z"
       },
       "languages": [
         {
@@ -34231,7 +33987,7 @@
       "id": "translate-direitosdigitais-pt",
       "name": "translate.direitosdigitais.pt",
       "url": "https://translate.direitosdigitais.pt",
-      "checked_at": "2026-12-12T22:23:45.644Z",
+      "checked_at": "2026-12-13T21:51:57.580Z",
       "country": {
         "code": "FI",
         "name": "Finland",
@@ -36234,7 +35990,7 @@
       "id": "translate-envs-net",
       "name": "translate.envs.net",
       "url": "https://translate.envs.net",
-      "checked_at": "2026-12-12T22:23:50.109Z",
+      "checked_at": "2026-12-13T21:52:00.172Z",
       "country": {
         "code": "FI",
         "name": "Finland",
@@ -39062,7 +38818,7 @@
       "id": "translate-filewave-com",
       "name": "translate.filewave.com",
       "url": "https://translate.filewave.com",
-      "checked_at": "2026-12-12T22:23:53.305Z",
+      "checked_at": "2026-12-13T21:52:01.015Z",
       "country": {
         "code": "US",
         "name": "United States",
@@ -41890,7 +41646,7 @@
       "id": "translate-hagocloud-com",
       "name": "translate.hagocloud.com",
       "url": "https://translate.hagocloud.com",
-      "checked_at": "2026-12-12T22:23:54.353Z",
+      "checked_at": "2026-12-13T21:52:03.303Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -41973,7 +41729,7 @@
       "id": "translate-ilabhub-atc-gr",
       "name": "translate.ilabhub.atc.gr",
       "url": "https://translate.ilabhub.atc.gr",
-      "checked_at": "2026-12-12T22:23:54.943Z",
+      "checked_at": "2026-12-13T21:52:07.043Z",
       "country": {
         "code": "FI",
         "name": "Finland",
@@ -44593,7 +44349,7 @@
       "id": "translate-libresoftware-cloud",
       "name": "translate.libresoftware.cloud",
       "url": "https://translate.libresoftware.cloud",
-      "checked_at": "2026-12-12T22:23:58.432Z",
+      "checked_at": "2026-12-13T21:52:08.702Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -44651,7 +44407,7 @@
       "id": "translate-mandello-com-br",
       "name": "translate.mandello.com.br",
       "url": "https://translate.mandello.com.br",
-      "checked_at": "2026-12-12T22:23:59.234Z",
+      "checked_at": "2026-12-13T21:52:10.667Z",
       "country": null,
       "languages": [
         {
@@ -47368,7 +47124,7 @@
       "id": "translate-multed-com",
       "name": "translate.multed.com",
       "url": "https://translate.multed.com",
-      "checked_at": "2026-12-12T22:23:59.252Z",
+      "checked_at": "2026-12-13T21:52:12.390Z",
       "country": {
         "code": "SE",
         "name": "Sweden",
@@ -47451,7 +47207,7 @@
       "id": "translate-myvoicecountscharitiesfoundation-org",
       "name": "translate.myvoicecountscharitiesfoundation.org",
       "url": "https://translate.myvoicecountscharitiesfoundation.org",
-      "checked_at": "2026-12-12T22:24:00.663Z",
+      "checked_at": "2026-12-13T21:52:12.686Z",
       "country": {
         "code": "US",
         "name": "United States",
@@ -47519,7 +47275,7 @@
       "id": "translate-ondocker-cynapsis-de",
       "name": "translate.ondocker.cynapsis.de",
       "url": "https://translate.ondocker.cynapsis.de",
-      "checked_at": "2026-12-12T22:24:02.171Z",
+      "checked_at": "2026-12-13T21:52:14.267Z",
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -50347,7 +50103,7 @@
       "id": "translate-orangc-net",
       "name": "translate.orangc.net",
       "url": "https://translate.orangc.net",
-      "checked_at": "2026-12-12T22:24:03.529Z",
+      "checked_at": "2026-12-13T21:52:16.740Z",
       "country": null,
       "languages": [
         {
@@ -53169,7 +52925,7 @@
       "id": "translate-peculiar-florist",
       "name": "translate.peculiar.florist",
       "url": "https://translate.peculiar.florist",
-      "checked_at": "2026-12-12T22:24:04.663Z",
+      "checked_at": "2026-12-13T21:52:17.505Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -55997,7 +55753,7 @@
       "id": "translate-retzo-net",
       "name": "translate.retzo.net",
       "url": "https://translate.retzo.net",
-      "checked_at": "2026-12-12T22:24:05.755Z",
+      "checked_at": "2026-12-13T21:52:19.087Z",
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -56041,7 +55797,7 @@
       "id": "translate-sendbazar-net",
       "name": "translate.sendbazar.net",
       "url": "https://translate.sendbazar.net",
-      "checked_at": "2026-12-12T22:24:06.141Z",
+      "checked_at": "2026-12-13T21:52:20.424Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -56109,7 +55865,7 @@
       "id": "translate-splidex-com",
       "name": "translate.splidex.com",
       "url": "https://translate.splidex.com",
-      "checked_at": "2026-12-12T22:24:08.104Z",
+      "checked_at": "2026-12-13T21:52:22.263Z",
       "country": null,
       "languages": [
         {
@@ -58931,7 +58687,7 @@
       "id": "translate-tedomum-fr",
       "name": "translate.tedomum.fr",
       "url": "https://translate.tedomum.fr",
-      "checked_at": "2026-12-12T22:24:08.889Z",
+      "checked_at": "2026-12-13T21:52:23.059Z",
       "country": {
         "code": "FR",
         "name": "France",
@@ -61759,13 +61515,13 @@
       "id": "translate-tedomum-net",
       "name": "translate.tedomum.net",
       "url": "https://translate.tedomum.net",
-      "checked_at": "2026-12-12T22:24:08.905Z",
+      "checked_at": "2026-12-13T21:52:23.213Z",
       "country": {
         "code": "FR",
         "name": "France",
-        "ip": "51.159.189.74",
+        "ip": "163.172.185.142",
         "source": "https://country.is",
-        "checked_at": "2026-12-11T23:42:23.460Z"
+        "checked_at": "2026-12-13T21:52:34.065Z"
       },
       "languages": [
         {
@@ -64587,7 +64343,7 @@
       "id": "translate-vnuchkov-su",
       "name": "translate.vnuchkov.su",
       "url": "https://translate.vnuchkov.su",
-      "checked_at": "2026-12-12T22:24:09.177Z",
+      "checked_at": "2026-12-13T21:52:27.132Z",
       "country": {
         "code": "RU",
         "name": "Russia",
@@ -67415,7 +67171,7 @@
       "id": "translate-wasyaco-com",
       "name": "translate.wasyaco.com",
       "url": "https://translate.wasyaco.com",
-      "checked_at": "2026-12-12T22:24:12.902Z",
+      "checked_at": "2026-12-13T21:52:27.344Z",
       "country": {
         "code": "US",
         "name": "United States",
