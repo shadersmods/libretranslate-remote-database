@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T02:01:12.554Z",
+  "generated_at": "2026-12-16T02:28:12.267Z",
   "instances": [
     {
       "id": "127903-xyz",
       "name": "127903.xyz",
       "url": "https://127903.xyz",
-      "checked_at": "2026-12-15T01:59:43.527Z",
+      "checked_at": "2026-12-16T02:26:11.503Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -198,7 +198,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "104.21.13.123",
-        "latency_ms": 437,
+        "latency_ms": 640,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -206,8 +206,8 @@
       "endpoints": {
         "health": {
           "http_status": 200,
-          "resolved_ip": "104.21.13.123",
-          "latency_ms": 695,
+          "resolved_ip": "172.67.167.245",
+          "latency_ms": 688,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -215,23 +215,23 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "104.21.13.123",
-          "latency_ms": 701,
+          "latency_ms": 596,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "settings": {
           "http_status": 200,
-          "resolved_ip": "172.67.167.245",
-          "latency_ms": 634,
+          "resolved_ip": "104.21.13.123",
+          "latency_ms": 246,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "homepage": {
           "http_status": 200,
-          "resolved_ip": "104.21.13.123",
-          "latency_ms": 649,
+          "resolved_ip": "172.67.167.245",
+          "latency_ms": 481,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -239,13 +239,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "104.21.13.123",
-          "latency_ms": 437,
+          "latency_ms": 640,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T01:59:43.527Z",
+      "last_open_at": "2026-12-16T02:26:11.503Z",
       "consecutive_failures": 0,
       "country": null
     },
@@ -253,7 +253,7 @@
       "id": "157-230-255-151-8085",
       "name": "157.230.255.151:8085",
       "url": "http://157.230.255.151:8085",
-      "checked_at": "2026-12-15T01:59:43.528Z",
+      "checked_at": "2026-12-16T02:26:11.505Z",
       "availability": "unreachable",
       "availability_reason": "No HTTP response before the request deadline",
       "down_check": {
@@ -278,7 +278,7 @@
           "settings": {
             "http_status": null,
             "resolved_ip": "157.230.255.151",
-            "latency_ms": 10001,
+            "latency_ms": 10000,
             "error": "timeout",
             "error_code": "ETIMEDOUT",
             "error_stage": "request"
@@ -286,7 +286,7 @@
           "homepage": {
             "http_status": null,
             "resolved_ip": "157.230.255.151",
-            "latency_ms": 10003,
+            "latency_ms": 10001,
             "error": "timeout",
             "error_code": "ETIMEDOUT",
             "error_stage": "request"
@@ -295,7 +295,7 @@
         "confirmation": {
           "http_status": null,
           "resolved_ip": "157.230.255.151",
-          "latency_ms": 15001,
+          "latency_ms": 15000,
           "error": "timeout",
           "error_code": "ETIMEDOUT",
           "error_stage": "request"
@@ -326,7 +326,7 @@
         "languages": {
           "http_status": null,
           "resolved_ip": "157.230.255.151",
-          "latency_ms": 15001,
+          "latency_ms": 15000,
           "error": "timeout",
           "error_code": "ETIMEDOUT",
           "error_stage": "request"
@@ -334,7 +334,7 @@
         "settings": {
           "http_status": null,
           "resolved_ip": "157.230.255.151",
-          "latency_ms": 10001,
+          "latency_ms": 10000,
           "error": "timeout",
           "error_code": "ETIMEDOUT",
           "error_stage": "request"
@@ -342,7 +342,7 @@
         "homepage": {
           "http_status": null,
           "resolved_ip": "157.230.255.151",
-          "latency_ms": 10003,
+          "latency_ms": 10001,
           "error": "timeout",
           "error_code": "ETIMEDOUT",
           "error_stage": "request"
@@ -350,7 +350,7 @@
         "translate": null
       },
       "last_open_at": "2026-11-29T15:39:48.002Z",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "country": {
         "code": "SG",
         "name": "Singapore",
@@ -363,7 +363,7 @@
       "id": "165-22-210-69-5111",
       "name": "165.22.210.69:5111",
       "url": "http://165.22.210.69:5111",
-      "checked_at": "2026-12-15T01:59:43.528Z",
+      "checked_at": "2026-12-16T02:26:11.505Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -411,7 +411,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "165.22.210.69",
-        "latency_ms": 441,
+        "latency_ms": 496,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -420,7 +420,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "165.22.210.69",
-          "latency_ms": 469,
+          "latency_ms": 499,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -428,7 +428,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "165.22.210.69",
-          "latency_ms": 415,
+          "latency_ms": 503,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -436,7 +436,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "165.22.210.69",
-          "latency_ms": 428,
+          "latency_ms": 510,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -444,7 +444,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "165.22.210.69",
-          "latency_ms": 646,
+          "latency_ms": 741,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -452,13 +452,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "165.22.210.69",
-          "latency_ms": 441,
+          "latency_ms": 496,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T01:59:43.528Z",
+      "last_open_at": "2026-12-16T02:26:11.505Z",
       "consecutive_failures": 0,
       "country": {
         "code": "IN",
@@ -472,7 +472,7 @@
       "id": "186-248-219-194-5001",
       "name": "186.248.219.194:5001",
       "url": "http://186.248.219.194:5001",
-      "checked_at": "2026-12-15T01:59:45.928Z",
+      "checked_at": "2026-12-16T02:26:14.158Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -559,7 +559,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "186.248.219.194",
-        "latency_ms": 299,
+        "latency_ms": 327,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -568,7 +568,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "186.248.219.194",
-          "latency_ms": 260,
+          "latency_ms": 351,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -576,7 +576,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "186.248.219.194",
-          "latency_ms": 261,
+          "latency_ms": 329,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -584,7 +584,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "186.248.219.194",
-          "latency_ms": 262,
+          "latency_ms": 331,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -592,7 +592,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "186.248.219.194",
-          "latency_ms": 387,
+          "latency_ms": 501,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -600,13 +600,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "186.248.219.194",
-          "latency_ms": 299,
+          "latency_ms": 327,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T01:59:45.928Z",
+      "last_open_at": "2026-12-16T02:26:14.158Z",
       "consecutive_failures": 0,
       "country": {
         "code": "BR",
@@ -620,12 +620,12 @@
       "id": "adminforge",
       "name": "adminForge",
       "url": "https://translate.adminforge.de",
-      "checked_at": "2026-12-15T01:59:46.643Z",
+      "checked_at": "2026-12-16T02:26:14.254Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
       "api_access": "open",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "offline_since": null,
       "reported_key_required": false,
       "files_translation": true,
@@ -3452,7 +3452,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "159.69.72.33",
-        "latency_ms": 525,
+        "latency_ms": 577,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -3461,7 +3461,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "159.69.72.33",
-          "latency_ms": 414,
+          "latency_ms": 620,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -3469,7 +3469,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "159.69.72.33",
-          "latency_ms": 400,
+          "latency_ms": 551,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -3477,7 +3477,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "159.69.72.33",
-          "latency_ms": 322,
+          "latency_ms": 431,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -3485,7 +3485,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "159.69.72.33",
-          "latency_ms": 399,
+          "latency_ms": 554,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -3493,13 +3493,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "159.69.72.33",
-          "latency_ms": 525,
+          "latency_ms": 577,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T01:59:46.643Z",
+      "last_open_at": "2026-12-16T02:26:14.254Z",
       "consecutive_failures": 0,
       "country": {
         "code": "DE",
@@ -3513,7 +3513,7 @@
       "id": "api-ml-translate-cider-sh",
       "name": "api-ml-translate.cider.sh",
       "url": "https://api-ml-translate.cider.sh",
-      "checked_at": "2026-12-15T01:59:47.397Z",
+      "checked_at": "2026-12-16T02:26:15.997Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -6344,8 +6344,8 @@
         },
         "skipped": null,
         "http_status": 200,
-        "resolved_ip": "172.67.74.147",
-        "latency_ms": 388,
+        "resolved_ip": "104.26.6.88",
+        "latency_ms": 373,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -6353,8 +6353,8 @@
       "endpoints": {
         "health": {
           "http_status": 200,
-          "resolved_ip": "104.26.6.88",
-          "latency_ms": 186,
+          "resolved_ip": "104.26.7.88",
+          "latency_ms": 243,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -6362,37 +6362,37 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "172.67.74.147",
-          "latency_ms": 158,
+          "latency_ms": 110,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "settings": {
           "http_status": 200,
-          "resolved_ip": "104.26.6.88",
-          "latency_ms": 273,
+          "resolved_ip": "104.26.7.88",
+          "latency_ms": 219,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "homepage": {
           "http_status": 200,
-          "resolved_ip": "172.67.74.147",
-          "latency_ms": 96,
+          "resolved_ip": "104.26.6.88",
+          "latency_ms": 199,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "translate": {
           "http_status": 200,
-          "resolved_ip": "172.67.74.147",
-          "latency_ms": 388,
+          "resolved_ip": "104.26.6.88",
+          "latency_ms": 373,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T01:59:47.397Z",
+      "last_open_at": "2026-12-16T02:26:15.997Z",
       "consecutive_failures": 0,
       "country": null
     },
@@ -6400,7 +6400,7 @@
       "id": "cryptimg-directappli-com",
       "name": "cryptimg.directappli.com",
       "url": "https://cryptimg.directappli.com",
-      "checked_at": "2026-12-15T01:59:48.498Z",
+      "checked_at": "2026-12-16T02:26:16.989Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -9231,8 +9231,8 @@
         },
         "skipped": null,
         "http_status": 200,
-        "resolved_ip": "104.21.0.247",
-        "latency_ms": 613,
+        "resolved_ip": "172.67.151.127",
+        "latency_ms": 774,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -9241,7 +9241,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "104.21.0.247",
-          "latency_ms": 426,
+          "latency_ms": 660,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -9249,37 +9249,37 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "104.21.0.247",
-          "latency_ms": 408,
+          "latency_ms": 625,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "settings": {
           "http_status": 200,
-          "resolved_ip": "104.21.0.247",
-          "latency_ms": 423,
+          "resolved_ip": "172.67.151.127",
+          "latency_ms": 625,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "homepage": {
           "http_status": 200,
-          "resolved_ip": "172.67.151.127",
-          "latency_ms": 489,
+          "resolved_ip": "104.21.0.247",
+          "latency_ms": 290,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "translate": {
           "http_status": 200,
-          "resolved_ip": "104.21.0.247",
-          "latency_ms": 613,
+          "resolved_ip": "172.67.151.127",
+          "latency_ms": 774,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T01:59:48.498Z",
+      "last_open_at": "2026-12-16T02:26:16.989Z",
       "consecutive_failures": 0,
       "country": null
     },
@@ -9287,46 +9287,53 @@
       "id": "cutie-dating",
       "name": "cutie.dating",
       "url": "https://translate.cutie.dating",
-      "checked_at": "2026-12-15T01:59:48.704Z",
+      "checked_at": "2026-12-16T02:26:17.142Z",
       "availability": "unreachable",
-      "availability_reason": "Network route unavailable from this checker",
+      "availability_reason": "No HTTP response before the request deadline",
       "down_check": {
         "policy": "connection-refused-v1",
         "primary": {
           "health": {
             "http_status": null,
             "resolved_ip": "109.230.238.120",
-            "latency_ms": 1731,
-            "error": "connection_error",
-            "error_code": "EHOSTUNREACH",
+            "latency_ms": 10001,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
             "error_stage": "request"
           },
           "languages": {
             "http_status": null,
             "resolved_ip": "109.230.238.120",
-            "latency_ms": 3167,
-            "error": "connection_error",
-            "error_code": "EHOSTUNREACH",
+            "latency_ms": 10000,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
             "error_stage": "request"
           },
           "settings": {
             "http_status": null,
             "resolved_ip": "109.230.238.120",
-            "latency_ms": 3168,
-            "error": "connection_error",
-            "error_code": "EHOSTUNREACH",
+            "latency_ms": 10002,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
             "error_stage": "request"
           },
           "homepage": {
             "http_status": null,
             "resolved_ip": "109.230.238.120",
-            "latency_ms": 6240,
-            "error": "connection_error",
-            "error_code": "EHOSTUNREACH",
+            "latency_ms": 10004,
+            "error": "timeout",
+            "error_code": "ETIMEDOUT",
             "error_stage": "request"
           }
         },
-        "confirmation": null
+        "confirmation": {
+          "http_status": null,
+          "resolved_ip": "109.230.238.120",
+          "latency_ms": 15000,
+          "error": "timeout",
+          "error_code": "ETIMEDOUT",
+          "error_stage": "request"
+        }
       },
       "api_access": "unverified",
       "version": null,
@@ -9345,39 +9352,39 @@
         "health": {
           "http_status": null,
           "resolved_ip": "109.230.238.120",
-          "latency_ms": 1731,
-          "error": "connection_error",
-          "error_code": "EHOSTUNREACH",
+          "latency_ms": 10001,
+          "error": "timeout",
+          "error_code": "ETIMEDOUT",
           "error_stage": "request"
         },
         "languages": {
           "http_status": null,
           "resolved_ip": "109.230.238.120",
-          "latency_ms": 3167,
-          "error": "connection_error",
-          "error_code": "EHOSTUNREACH",
+          "latency_ms": 15000,
+          "error": "timeout",
+          "error_code": "ETIMEDOUT",
           "error_stage": "request"
         },
         "settings": {
           "http_status": null,
           "resolved_ip": "109.230.238.120",
-          "latency_ms": 3168,
-          "error": "connection_error",
-          "error_code": "EHOSTUNREACH",
+          "latency_ms": 10002,
+          "error": "timeout",
+          "error_code": "ETIMEDOUT",
           "error_stage": "request"
         },
         "homepage": {
           "http_status": null,
           "resolved_ip": "109.230.238.120",
-          "latency_ms": 6240,
-          "error": "connection_error",
-          "error_code": "EHOSTUNREACH",
+          "latency_ms": 10004,
+          "error": "timeout",
+          "error_code": "ETIMEDOUT",
           "error_stage": "request"
         },
         "translate": null
       },
       "last_open_at": null,
-      "consecutive_failures": 31,
+      "consecutive_failures": 32,
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -9390,7 +9397,7 @@
       "id": "demo1-libretranslate-lntechnology-co-th",
       "name": "demo1-libretranslate.lntechnology.co.th",
       "url": "https://demo1-libretranslate.lntechnology.co.th",
-      "checked_at": "2026-12-15T01:59:50.858Z",
+      "checked_at": "2026-12-16T02:26:19.964Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -9438,7 +9445,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "172.67.211.242",
-        "latency_ms": 1467,
+        "latency_ms": 1199,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -9447,7 +9454,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "172.67.211.242",
-          "latency_ms": 1150,
+          "latency_ms": 1191,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -9455,7 +9462,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "172.67.211.242",
-          "latency_ms": 1121,
+          "latency_ms": 291,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -9463,7 +9470,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "104.21.59.35",
-          "latency_ms": 1488,
+          "latency_ms": 976,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -9471,7 +9478,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "104.21.59.35",
-          "latency_ms": 1197,
+          "latency_ms": 313,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -9479,13 +9486,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "172.67.211.242",
-          "latency_ms": 1467,
+          "latency_ms": 1199,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T01:59:50.858Z",
+      "last_open_at": "2026-12-16T02:26:19.964Z",
       "consecutive_failures": 0,
       "country": null
     },
@@ -9493,7 +9500,7 @@
       "id": "dialect",
       "name": "Dialect",
       "url": "https://lt.dialectapp.org",
-      "checked_at": "2026-12-15T01:59:57.281Z",
+      "checked_at": "2026-12-16T02:26:23.934Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -12070,7 +12077,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "172.67.179.172",
-        "latency_ms": 571,
+        "latency_ms": 826,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -12079,7 +12086,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "172.67.179.172",
-          "latency_ms": 480,
+          "latency_ms": 687,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12087,15 +12094,15 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "172.67.179.172",
-          "latency_ms": 514,
+          "latency_ms": 842,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "settings": {
           "http_status": 200,
-          "resolved_ip": "104.21.18.28",
-          "latency_ms": 428,
+          "resolved_ip": "172.67.179.172",
+          "latency_ms": 230,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12103,7 +12110,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "104.21.18.28",
-          "latency_ms": 542,
+          "latency_ms": 269,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12111,13 +12118,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "172.67.179.172",
-          "latency_ms": 571,
+          "latency_ms": 826,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T01:59:57.281Z",
+      "last_open_at": "2026-12-16T02:26:23.934Z",
       "consecutive_failures": 0,
       "country": null
     },
@@ -12125,7 +12132,7 @@
       "id": "displ",
       "name": "displ.eu",
       "url": "https://libretranslate.dev.displ.eu",
-      "checked_at": "2026-12-15T01:59:59.817Z",
+      "checked_at": "2026-12-16T02:26:26.789Z",
       "availability": "degraded",
       "availability_reason": "HTTP 503; API check incomplete",
       "down_check": null,
@@ -12146,7 +12153,7 @@
         "health": {
           "http_status": 503,
           "resolved_ip": "167.233.10.205",
-          "latency_ms": 727,
+          "latency_ms": 888,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12154,7 +12161,7 @@
         "languages": {
           "http_status": 503,
           "resolved_ip": "167.233.10.205",
-          "latency_ms": 317,
+          "latency_ms": 430,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12162,7 +12169,7 @@
         "settings": {
           "http_status": 503,
           "resolved_ip": "167.233.10.205",
-          "latency_ms": 321,
+          "latency_ms": 420,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12170,7 +12177,7 @@
         "homepage": {
           "http_status": 503,
           "resolved_ip": "167.233.10.205",
-          "latency_ms": 318,
+          "latency_ms": 417,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12178,7 +12185,7 @@
         "translate": null
       },
       "last_open_at": null,
-      "consecutive_failures": 31,
+      "consecutive_failures": 32,
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -12191,7 +12198,7 @@
       "id": "fedilab",
       "name": "Fedilab",
       "url": "https://translate.fedilab.app",
-      "checked_at": "2026-12-15T02:00:01.500Z",
+      "checked_at": "2026-12-16T02:26:28.945Z",
       "availability": "degraded",
       "availability_reason": "HTTP 403; API check incomplete",
       "down_check": null,
@@ -12212,7 +12219,7 @@
         "health": {
           "http_status": 403,
           "resolved_ip": "65.109.77.92",
-          "latency_ms": 331,
+          "latency_ms": 685,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12220,7 +12227,7 @@
         "languages": {
           "http_status": 403,
           "resolved_ip": "65.109.77.92",
-          "latency_ms": 300,
+          "latency_ms": 484,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12228,7 +12235,7 @@
         "settings": {
           "http_status": 403,
           "resolved_ip": "65.109.77.92",
-          "latency_ms": 299,
+          "latency_ms": 491,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12236,7 +12243,7 @@
         "homepage": {
           "http_status": 403,
           "resolved_ip": "65.109.77.92",
-          "latency_ms": 300,
+          "latency_ms": 491,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12244,7 +12251,7 @@
         "translate": null
       },
       "last_open_at": null,
-      "consecutive_failures": 31,
+      "consecutive_failures": 32,
       "country": {
         "code": "FI",
         "name": "Finland",
@@ -12257,7 +12264,7 @@
       "id": "fluffynet",
       "name": "Fluffynet",
       "url": "https://translate.fluffynet.dev",
-      "checked_at": "2026-12-15T02:00:02.730Z",
+      "checked_at": "2026-12-16T02:26:31.097Z",
       "availability": "degraded",
       "availability_reason": "HTTP 525; API check incomplete",
       "down_check": null,
@@ -12277,32 +12284,32 @@
       "endpoints": {
         "health": {
           "http_status": 525,
-          "resolved_ip": "172.67.162.82",
-          "latency_ms": 504,
+          "resolved_ip": "104.21.66.167",
+          "latency_ms": 698,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "languages": {
           "http_status": 525,
-          "resolved_ip": "172.67.162.82",
-          "latency_ms": 353,
+          "resolved_ip": "104.21.66.167",
+          "latency_ms": 589,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "settings": {
           "http_status": 525,
-          "resolved_ip": "104.21.66.167",
-          "latency_ms": 339,
+          "resolved_ip": "172.67.162.82",
+          "latency_ms": 486,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "homepage": {
           "http_status": 525,
-          "resolved_ip": "172.67.162.82",
-          "latency_ms": 353,
+          "resolved_ip": "104.21.66.167",
+          "latency_ms": 487,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12310,14 +12317,14 @@
         "translate": null
       },
       "last_open_at": "2026-11-30T19:25:25.569Z",
-      "consecutive_failures": 13,
+      "consecutive_failures": 14,
       "country": null
     },
     {
       "id": "funnel4-ghost-tint-ts-net-8443",
       "name": "funnel4.ghost-tint.ts.net:8443",
       "url": "https://funnel4.ghost-tint.ts.net:8443",
-      "checked_at": "2026-12-15T02:00:03.011Z",
+      "checked_at": "2026-12-16T02:26:33.358Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -12421,7 +12428,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "208.111.35.209",
-        "latency_ms": 957,
+        "latency_ms": 808,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -12430,15 +12437,15 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "208.111.34.11",
-          "latency_ms": 630,
+          "latency_ms": 524,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "languages": {
           "http_status": 200,
-          "resolved_ip": "208.111.34.11",
-          "latency_ms": 495,
+          "resolved_ip": "208.111.35.209",
+          "latency_ms": 397,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12446,15 +12453,15 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "208.111.34.11",
-          "latency_ms": 444,
+          "latency_ms": 297,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "homepage": {
           "http_status": 200,
-          "resolved_ip": "208.111.35.209",
-          "latency_ms": 585,
+          "resolved_ip": "208.111.34.11",
+          "latency_ms": 360,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -12462,13 +12469,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "208.111.35.209",
-          "latency_ms": 957,
+          "latency_ms": 808,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:03.011Z",
+      "last_open_at": "2026-12-16T02:26:33.358Z",
       "consecutive_failures": 0,
       "country": {
         "code": "US",
@@ -12482,7 +12489,7 @@
       "id": "lecturescribes-net",
       "name": "lecturescribes.net",
       "url": "https://lecturescribes.net",
-      "checked_at": "2026-12-15T02:00:04.279Z",
+      "checked_at": "2026-12-16T02:26:35.745Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -15209,7 +15216,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "147.93.144.4",
-        "latency_ms": 71,
+        "latency_ms": 317,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -15218,7 +15225,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "147.93.144.4",
-          "latency_ms": 133,
+          "latency_ms": 386,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -15226,7 +15233,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "147.93.144.4",
-          "latency_ms": 150,
+          "latency_ms": 411,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -15234,7 +15241,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "147.93.144.4",
-          "latency_ms": 41,
+          "latency_ms": 320,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -15242,7 +15249,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "147.93.144.4",
-          "latency_ms": 110,
+          "latency_ms": 433,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -15250,13 +15257,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "147.93.144.4",
-          "latency_ms": 71,
+          "latency_ms": 317,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:04.279Z",
+      "last_open_at": "2026-12-16T02:26:35.745Z",
       "consecutive_failures": 0,
       "country": {
         "code": "US",
@@ -15270,7 +15277,7 @@
       "id": "libretranslate-bolha-tools",
       "name": "libretranslate.bolha.tools",
       "url": "https://libretranslate.bolha.tools",
-      "checked_at": "2026-12-15T02:00:04.786Z",
+      "checked_at": "2026-12-16T02:26:37.613Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -18102,7 +18109,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "15.235.51.205",
-        "latency_ms": 643,
+        "latency_ms": 434,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -18111,7 +18118,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "15.235.51.205",
-          "latency_ms": 99,
+          "latency_ms": 663,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -18119,7 +18126,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "15.235.51.205",
-          "latency_ms": 62,
+          "latency_ms": 249,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -18127,7 +18134,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "15.235.51.205",
-          "latency_ms": 62,
+          "latency_ms": 226,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -18135,7 +18142,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "15.235.51.205",
-          "latency_ms": 71,
+          "latency_ms": 285,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -18143,13 +18150,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "15.235.51.205",
-          "latency_ms": 643,
+          "latency_ms": 434,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:04.786Z",
+      "last_open_at": "2026-12-16T02:26:37.613Z",
       "consecutive_failures": 0,
       "country": {
         "code": "CA",
@@ -18163,7 +18170,7 @@
       "id": "libretranslate-com",
       "name": "LibreTranslate.com",
       "url": "https://libretranslate.com",
-      "checked_at": "2026-12-15T02:00:05.724Z",
+      "checked_at": "2026-12-16T02:26:39.473Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -21101,8 +21108,8 @@
         },
         "skipped": null,
         "http_status": 400,
-        "resolved_ip": "172.67.213.179",
-        "latency_ms": 466,
+        "resolved_ip": "104.21.93.181",
+        "latency_ms": 731,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -21111,15 +21118,15 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "172.67.213.179",
-          "latency_ms": 460,
+          "latency_ms": 804,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "languages": {
           "http_status": 200,
-          "resolved_ip": "104.21.93.181",
-          "latency_ms": 620,
+          "resolved_ip": "172.67.213.179",
+          "latency_ms": 393,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -21127,7 +21134,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "172.67.213.179",
-          "latency_ms": 298,
+          "latency_ms": 734,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -21135,15 +21142,15 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "172.67.213.179",
-          "latency_ms": 158,
+          "latency_ms": 243,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "translate": {
           "http_status": 400,
-          "resolved_ip": "172.67.213.179",
-          "latency_ms": 466,
+          "resolved_ip": "104.21.93.181",
+          "latency_ms": 731,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -21157,7 +21164,7 @@
       "id": "libretranslate-ideedusiecle-com",
       "name": "libretranslate.ideedusiecle.com",
       "url": "https://libretranslate.ideedusiecle.com",
-      "checked_at": "2026-12-15T02:00:06.123Z",
+      "checked_at": "2026-12-16T02:26:42.379Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -21204,8 +21211,8 @@
         },
         "skipped": null,
         "http_status": 200,
-        "resolved_ip": "104.21.71.181",
-        "latency_ms": 348,
+        "resolved_ip": "172.67.147.248",
+        "latency_ms": 1621,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -21213,46 +21220,46 @@
       "endpoints": {
         "health": {
           "http_status": 200,
-          "resolved_ip": "172.67.147.248",
-          "latency_ms": 389,
+          "resolved_ip": "104.21.71.181",
+          "latency_ms": 706,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "languages": {
           "http_status": 200,
-          "resolved_ip": "104.21.71.181",
-          "latency_ms": 332,
+          "resolved_ip": "172.67.147.248",
+          "latency_ms": 535,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "settings": {
           "http_status": 200,
-          "resolved_ip": "104.21.71.181",
-          "latency_ms": 475,
+          "resolved_ip": "172.67.147.248",
+          "latency_ms": 240,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "homepage": {
           "http_status": 200,
-          "resolved_ip": "172.67.147.248",
-          "latency_ms": 163,
+          "resolved_ip": "104.21.71.181",
+          "latency_ms": 258,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "translate": {
           "http_status": 200,
-          "resolved_ip": "104.21.71.181",
-          "latency_ms": 348,
+          "resolved_ip": "172.67.147.248",
+          "latency_ms": 1621,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:06.123Z",
+      "last_open_at": "2026-12-16T02:26:42.379Z",
       "consecutive_failures": 0,
       "country": null
     },
@@ -21260,7 +21267,7 @@
       "id": "mrwe-de",
       "name": "mrwe.de",
       "url": "https://mrwe.de",
-      "checked_at": "2026-12-15T02:00:07.727Z",
+      "checked_at": "2026-12-16T02:26:45.739Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -24092,7 +24099,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "188.165.207.225",
-        "latency_ms": 444,
+        "latency_ms": 622,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -24101,7 +24108,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "188.165.207.225",
-          "latency_ms": 477,
+          "latency_ms": 2998,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -24109,7 +24116,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "188.165.207.225",
-          "latency_ms": 356,
+          "latency_ms": 586,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -24117,7 +24124,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "188.165.207.225",
-          "latency_ms": 267,
+          "latency_ms": 451,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -24125,7 +24132,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "188.165.207.225",
-          "latency_ms": 356,
+          "latency_ms": 634,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -24133,13 +24140,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "188.165.207.225",
-          "latency_ms": 444,
+          "latency_ms": 622,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:07.727Z",
+      "last_open_at": "2026-12-16T02:26:45.739Z",
       "consecutive_failures": 0,
       "country": {
         "code": "FR",
@@ -24153,7 +24160,7 @@
       "id": "opentranslate-devol-it",
       "name": "opentranslate.devol.it",
       "url": "https://opentranslate.devol.it",
-      "checked_at": "2026-12-15T02:00:07.830Z",
+      "checked_at": "2026-12-16T02:26:51.032Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -24420,7 +24427,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "95.216.96.220",
-        "latency_ms": 440,
+        "latency_ms": 485,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -24429,7 +24436,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "95.216.96.220",
-          "latency_ms": 614,
+          "latency_ms": 667,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -24437,7 +24444,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "95.216.96.220",
-          "latency_ms": 373,
+          "latency_ms": 494,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -24445,7 +24452,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "95.216.96.220",
-          "latency_ms": 416,
+          "latency_ms": 496,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -24453,7 +24460,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "95.216.96.220",
-          "latency_ms": 452,
+          "latency_ms": 657,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -24461,13 +24468,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "95.216.96.220",
-          "latency_ms": 440,
+          "latency_ms": 485,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:07.830Z",
+      "last_open_at": "2026-12-16T02:26:51.032Z",
       "consecutive_failures": 0,
       "country": {
         "code": "FI",
@@ -24481,7 +24488,7 @@
       "id": "osnabrueck",
       "name": "University of Osnabrück",
       "url": "https://translate.virtuos.uni-osnabrueck.de",
-      "checked_at": "2026-12-15T02:00:09.628Z",
+      "checked_at": "2026-12-16T02:26:53.832Z",
       "availability": "unreachable",
       "availability_reason": "IPv6 route unavailable from this checker",
       "down_check": {
@@ -24490,7 +24497,7 @@
           "health": {
             "http_status": null,
             "resolved_ip": "131.173.19.206",
-            "latency_ms": 10003,
+            "latency_ms": 10004,
             "error": "timeout",
             "error_code": "ETIMEDOUT",
             "error_stage": "request"
@@ -24498,7 +24505,7 @@
           "languages": {
             "http_status": null,
             "resolved_ip": "131.173.19.206",
-            "latency_ms": 10004,
+            "latency_ms": 10005,
             "error": "timeout",
             "error_code": "ETIMEDOUT",
             "error_stage": "request"
@@ -24506,7 +24513,7 @@
           "settings": {
             "http_status": null,
             "resolved_ip": "131.173.19.206",
-            "latency_ms": 10005,
+            "latency_ms": 10001,
             "error": "timeout",
             "error_code": "ETIMEDOUT",
             "error_stage": "request"
@@ -24546,7 +24553,7 @@
         "health": {
           "http_status": null,
           "resolved_ip": "131.173.19.206",
-          "latency_ms": 10003,
+          "latency_ms": 10004,
           "error": "timeout",
           "error_code": "ETIMEDOUT",
           "error_stage": "request"
@@ -24562,7 +24569,7 @@
         "settings": {
           "http_status": null,
           "resolved_ip": "131.173.19.206",
-          "latency_ms": 10005,
+          "latency_ms": 10001,
           "error": "timeout",
           "error_code": "ETIMEDOUT",
           "error_stage": "request"
@@ -24578,7 +24585,7 @@
         "translate": null
       },
       "last_open_at": "2026-12-09T21:14:55.839Z",
-      "consecutive_failures": 5,
+      "consecutive_failures": 6,
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -24591,7 +24598,7 @@
       "id": "sans-nuage",
       "name": "Sans Nuage",
       "url": "https://traduire.sans-nuage.fr",
-      "checked_at": "2026-12-15T02:00:10.125Z",
+      "checked_at": "2026-12-16T02:27:08.509Z",
       "availability": "unreachable",
       "availability_reason": "IPv6 route unavailable from this checker",
       "down_check": {
@@ -24600,7 +24607,7 @@
           "health": {
             "http_status": null,
             "resolved_ip": "89.234.141.80",
-            "latency_ms": 10002,
+            "latency_ms": 10000,
             "error": "timeout",
             "error_code": "ETIMEDOUT",
             "error_stage": "request"
@@ -24624,7 +24631,7 @@
           "homepage": {
             "http_status": null,
             "resolved_ip": "89.234.141.80",
-            "latency_ms": 10001,
+            "latency_ms": 10000,
             "error": "timeout",
             "error_code": "ETIMEDOUT",
             "error_stage": "request"
@@ -24656,7 +24663,7 @@
         "health": {
           "http_status": null,
           "resolved_ip": "89.234.141.80",
-          "latency_ms": 10002,
+          "latency_ms": 10000,
           "error": "timeout",
           "error_code": "ETIMEDOUT",
           "error_stage": "request"
@@ -24680,7 +24687,7 @@
         "homepage": {
           "http_status": null,
           "resolved_ip": "89.234.141.80",
-          "latency_ms": 10001,
+          "latency_ms": 10000,
           "error": "timeout",
           "error_code": "ETIMEDOUT",
           "error_stage": "request"
@@ -24688,7 +24695,7 @@
         "translate": null
       },
       "last_open_at": "2026-12-07T19:49:33.473Z",
-      "consecutive_failures": 7,
+      "consecutive_failures": 8,
       "country": {
         "code": "FR",
         "name": "France",
@@ -24701,7 +24708,7 @@
       "id": "taketh-is",
       "name": "taketh.is",
       "url": "https://taketh.is",
-      "checked_at": "2026-12-15T02:00:40.535Z",
+      "checked_at": "2026-12-16T02:27:14.151Z",
       "availability": "unreachable",
       "availability_reason": "TLS certificate or handshake failure (ERR_TLS_CERT_ALTNAME_INVALID)",
       "down_check": {
@@ -24710,7 +24717,7 @@
           "health": {
             "http_status": null,
             "resolved_ip": "95.216.221.17",
-            "latency_ms": 315,
+            "latency_ms": 593,
             "error": "tls_error",
             "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
             "error_stage": "request"
@@ -24718,7 +24725,7 @@
           "languages": {
             "http_status": null,
             "resolved_ip": "95.216.221.17",
-            "latency_ms": 203,
+            "latency_ms": 330,
             "error": "tls_error",
             "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
             "error_stage": "request"
@@ -24726,7 +24733,7 @@
           "settings": {
             "http_status": null,
             "resolved_ip": "95.216.221.17",
-            "latency_ms": 202,
+            "latency_ms": 333,
             "error": "tls_error",
             "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
             "error_stage": "request"
@@ -24734,7 +24741,7 @@
           "homepage": {
             "http_status": null,
             "resolved_ip": "95.216.221.17",
-            "latency_ms": 203,
+            "latency_ms": 324,
             "error": "tls_error",
             "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
             "error_stage": "request"
@@ -24759,7 +24766,7 @@
         "health": {
           "http_status": null,
           "resolved_ip": "95.216.221.17",
-          "latency_ms": 315,
+          "latency_ms": 593,
           "error": "tls_error",
           "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
           "error_stage": "request"
@@ -24767,7 +24774,7 @@
         "languages": {
           "http_status": null,
           "resolved_ip": "95.216.221.17",
-          "latency_ms": 203,
+          "latency_ms": 330,
           "error": "tls_error",
           "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
           "error_stage": "request"
@@ -24775,7 +24782,7 @@
         "settings": {
           "http_status": null,
           "resolved_ip": "95.216.221.17",
-          "latency_ms": 202,
+          "latency_ms": 333,
           "error": "tls_error",
           "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
           "error_stage": "request"
@@ -24783,7 +24790,7 @@
         "homepage": {
           "http_status": null,
           "resolved_ip": "95.216.221.17",
-          "latency_ms": 203,
+          "latency_ms": 324,
           "error": "tls_error",
           "error_code": "ERR_TLS_CERT_ALTNAME_INVALID",
           "error_stage": "request"
@@ -24791,7 +24798,7 @@
         "translate": null
       },
       "last_open_at": null,
-      "consecutive_failures": 31,
+      "consecutive_failures": 32,
       "country": {
         "code": "FI",
         "name": "Finland",
@@ -24804,7 +24811,7 @@
       "id": "tr-asturias-red",
       "name": "tr.asturias.red",
       "url": "https://tr.asturias.red",
-      "checked_at": "2026-12-15T02:00:41.457Z",
+      "checked_at": "2026-12-16T02:27:15.731Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -27636,7 +27643,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "188.171.246.122",
-        "latency_ms": 1059,
+        "latency_ms": 925,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -27645,7 +27652,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "188.171.246.122",
-          "latency_ms": 373,
+          "latency_ms": 535,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -27653,7 +27660,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "188.171.246.122",
-          "latency_ms": 381,
+          "latency_ms": 648,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -27661,7 +27668,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "188.171.246.122",
-          "latency_ms": 266,
+          "latency_ms": 450,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -27669,7 +27676,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "188.171.246.122",
-          "latency_ms": 350,
+          "latency_ms": 767,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -27677,13 +27684,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "188.171.246.122",
-          "latency_ms": 1059,
+          "latency_ms": 925,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:41.457Z",
+      "last_open_at": "2026-12-16T02:27:15.731Z",
       "consecutive_failures": 0,
       "country": {
         "code": "ES",
@@ -27697,7 +27704,7 @@
       "id": "tr-doufei-eu-org",
       "name": "tr.doufei.eu.org",
       "url": "https://tr.doufei.eu.org",
-      "checked_at": "2026-12-15T02:00:43.888Z",
+      "checked_at": "2026-12-16T02:27:19.057Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -27735,7 +27742,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "147.224.244.198",
-        "latency_ms": 467,
+        "latency_ms": 324,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -27744,7 +27751,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "147.224.244.198",
-          "latency_ms": 319,
+          "latency_ms": 156,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -27752,7 +27759,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "147.224.244.198",
-          "latency_ms": 196,
+          "latency_ms": 23,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -27760,7 +27767,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "147.224.244.198",
-          "latency_ms": 194,
+          "latency_ms": 19,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -27768,7 +27775,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "147.224.244.198",
-          "latency_ms": 302,
+          "latency_ms": 53,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -27776,13 +27783,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "147.224.244.198",
-          "latency_ms": 467,
+          "latency_ms": 324,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:43.888Z",
+      "last_open_at": "2026-12-16T02:27:19.057Z",
       "consecutive_failures": 0,
       "country": {
         "code": "US",
@@ -27796,7 +27803,7 @@
       "id": "tr-uomainfra-fi",
       "name": "tr.uomainfra.fi",
       "url": "https://tr.uomainfra.fi",
-      "checked_at": "2026-12-15T02:00:45.367Z",
+      "checked_at": "2026-12-16T02:27:19.633Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -28303,7 +28310,7 @@
         "skipped": null,
         "http_status": 429,
         "resolved_ip": "46.62.242.206",
-        "latency_ms": 369,
+        "latency_ms": 558,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -28312,7 +28319,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "46.62.242.206",
-          "latency_ms": 410,
+          "latency_ms": 682,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -28320,7 +28327,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "46.62.242.206",
-          "latency_ms": 351,
+          "latency_ms": 882,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -28328,7 +28335,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "46.62.242.206",
-          "latency_ms": 305,
+          "latency_ms": 547,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -28336,7 +28343,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "46.62.242.206",
-          "latency_ms": 402,
+          "latency_ms": 1257,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -28344,7 +28351,7 @@
         "translate": {
           "http_status": 429,
           "resolved_ip": "46.62.242.206",
-          "latency_ms": 369,
+          "latency_ms": 558,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -28364,7 +28371,7 @@
       "id": "traduzioni-serviziliberi-it",
       "name": "traduzioni.serviziliberi.it",
       "url": "https://traduzioni.serviziliberi.it",
-      "checked_at": "2026-12-15T02:00:47.205Z",
+      "checked_at": "2026-12-16T02:27:23.561Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -30493,7 +30500,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "185.229.239.47",
-        "latency_ms": 898,
+        "latency_ms": 1548,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -30502,7 +30509,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "185.229.239.47",
-          "latency_ms": 625,
+          "latency_ms": 2035,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -30510,7 +30517,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "185.229.239.47",
-          "latency_ms": 288,
+          "latency_ms": 1025,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -30518,7 +30525,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "185.229.239.47",
-          "latency_ms": 284,
+          "latency_ms": 1437,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -30526,7 +30533,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "185.229.239.47",
-          "latency_ms": 390,
+          "latency_ms": 684,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -30534,13 +30541,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "185.229.239.47",
-          "latency_ms": 898,
+          "latency_ms": 1548,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:47.205Z",
+      "last_open_at": "2026-12-16T02:27:23.561Z",
       "consecutive_failures": 0,
       "country": {
         "code": "IT",
@@ -30554,7 +30561,7 @@
       "id": "translate-3speak-tv",
       "name": "translate.3speak.tv",
       "url": "https://translate.3speak.tv",
-      "checked_at": "2026-12-15T02:00:49.691Z",
+      "checked_at": "2026-12-16T02:27:30.290Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -31096,7 +31103,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "15.204.229.29",
-        "latency_ms": 332,
+        "latency_ms": 507,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -31105,7 +31112,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "15.204.229.29",
-          "latency_ms": 34,
+          "latency_ms": 217,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -31113,7 +31120,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "15.204.229.29",
-          "latency_ms": 19,
+          "latency_ms": 219,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -31121,7 +31128,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "15.204.229.29",
-          "latency_ms": 17,
+          "latency_ms": 225,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -31129,7 +31136,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "15.204.229.29",
-          "latency_ms": 19,
+          "latency_ms": 251,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -31137,13 +31144,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "15.204.229.29",
-          "latency_ms": 332,
+          "latency_ms": 507,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:49.691Z",
+      "last_open_at": "2026-12-16T02:27:30.290Z",
       "consecutive_failures": 0,
       "country": {
         "code": "US",
@@ -31157,7 +31164,7 @@
       "id": "translate-blackwallgate-ipv64-net",
       "name": "translate.blackwallgate.ipv64.net",
       "url": "https://translate.blackwallgate.ipv64.net",
-      "checked_at": "2026-12-15T02:00:50.113Z",
+      "checked_at": "2026-12-16T02:27:31.711Z",
       "availability": "unreachable",
       "availability_reason": "IPv6 route unavailable from this checker",
       "down_check": {
@@ -31166,7 +31173,7 @@
           "health": {
             "http_status": null,
             "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
-            "latency_ms": 113,
+            "latency_ms": 240,
             "error": "connection_error",
             "error_code": "ENETUNREACH",
             "error_stage": "request"
@@ -31174,7 +31181,7 @@
           "languages": {
             "http_status": null,
             "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
-            "latency_ms": 1,
+            "latency_ms": 256,
             "error": "connection_error",
             "error_code": "ENETUNREACH",
             "error_stage": "request"
@@ -31182,7 +31189,7 @@
           "settings": {
             "http_status": null,
             "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
-            "latency_ms": 1,
+            "latency_ms": 228,
             "error": "connection_error",
             "error_code": "ENETUNREACH",
             "error_stage": "request"
@@ -31190,7 +31197,7 @@
           "homepage": {
             "http_status": null,
             "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
-            "latency_ms": 1,
+            "latency_ms": 241,
             "error": "connection_error",
             "error_code": "ENETUNREACH",
             "error_stage": "request"
@@ -31215,7 +31222,7 @@
         "health": {
           "http_status": null,
           "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
-          "latency_ms": 113,
+          "latency_ms": 240,
           "error": "connection_error",
           "error_code": "ENETUNREACH",
           "error_stage": "request"
@@ -31223,7 +31230,7 @@
         "languages": {
           "http_status": null,
           "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
-          "latency_ms": 1,
+          "latency_ms": 256,
           "error": "connection_error",
           "error_code": "ENETUNREACH",
           "error_stage": "request"
@@ -31231,7 +31238,7 @@
         "settings": {
           "http_status": null,
           "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
-          "latency_ms": 1,
+          "latency_ms": 228,
           "error": "connection_error",
           "error_code": "ENETUNREACH",
           "error_stage": "request"
@@ -31239,7 +31246,7 @@
         "homepage": {
           "http_status": null,
           "resolved_ip": "2a03:b580:ab6e:b101:be24:11ff:fe43:a4da",
-          "latency_ms": 1,
+          "latency_ms": 241,
           "error": "connection_error",
           "error_code": "ENETUNREACH",
           "error_stage": "request"
@@ -31247,7 +31254,7 @@
         "translate": null
       },
       "last_open_at": "2026-11-16T12:14:44.959Z",
-      "consecutive_failures": 29,
+      "consecutive_failures": 30,
       "country": {
         "code": "DE",
         "name": "Germany",
@@ -31260,7 +31267,7 @@
       "id": "translate-blueva-net",
       "name": "translate.blueva.net",
       "url": "https://translate.blueva.net",
-      "checked_at": "2026-12-15T02:00:50.229Z",
+      "checked_at": "2026-12-16T02:27:32.677Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -33987,7 +33994,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "172.67.212.241",
-        "latency_ms": 880,
+        "latency_ms": 666,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -33995,16 +34002,16 @@
       "endpoints": {
         "health": {
           "http_status": 200,
-          "resolved_ip": "104.21.35.36",
-          "latency_ms": 371,
+          "resolved_ip": "172.67.212.241",
+          "latency_ms": 604,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "languages": {
           "http_status": 200,
-          "resolved_ip": "104.21.35.36",
-          "latency_ms": 373,
+          "resolved_ip": "172.67.212.241",
+          "latency_ms": 576,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -34012,15 +34019,15 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "172.67.212.241",
-          "latency_ms": 346,
+          "latency_ms": 242,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "homepage": {
           "http_status": 200,
-          "resolved_ip": "172.67.212.241",
-          "latency_ms": 383,
+          "resolved_ip": "104.21.35.36",
+          "latency_ms": 286,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -34028,13 +34035,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "172.67.212.241",
-          "latency_ms": 880,
+          "latency_ms": 666,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:50.229Z",
+      "last_open_at": "2026-12-16T02:27:32.677Z",
       "consecutive_failures": 0,
       "country": null
     },
@@ -34042,7 +34049,7 @@
       "id": "translate-brothertec-eu",
       "name": "translate.brothertec.eu",
       "url": "https://translate.brothertec.eu",
-      "checked_at": "2026-12-15T02:00:51.645Z",
+      "checked_at": "2026-12-16T02:27:35.051Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -36874,7 +36881,7 @@
         "skipped": null,
         "http_status": 400,
         "resolved_ip": "157.90.177.171",
-        "latency_ms": 302,
+        "latency_ms": 423,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -36883,7 +36890,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "157.90.177.171",
-          "latency_ms": 320,
+          "latency_ms": 671,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -36891,7 +36898,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "157.90.177.171",
-          "latency_ms": 411,
+          "latency_ms": 552,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -36899,7 +36906,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "157.90.177.171",
-          "latency_ms": 304,
+          "latency_ms": 414,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -36907,7 +36914,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "157.90.177.171",
-          "latency_ms": 407,
+          "latency_ms": 566,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -36915,7 +36922,7 @@
         "translate": {
           "http_status": 400,
           "resolved_ip": "157.90.177.171",
-          "latency_ms": 302,
+          "latency_ms": 423,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -36935,7 +36942,7 @@
       "id": "translate-cls-ru-nl",
       "name": "translate.cls.ru.nl",
       "url": "https://translate.cls.ru.nl",
-      "checked_at": "2026-12-15T02:00:52.131Z",
+      "checked_at": "2026-12-16T02:27:35.845Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -37183,7 +37190,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "131.174.114.240",
-        "latency_ms": 395,
+        "latency_ms": 858,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -37192,7 +37199,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "131.174.114.240",
-          "latency_ms": 590,
+          "latency_ms": 1425,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -37200,7 +37207,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "131.174.114.240",
-          "latency_ms": 306,
+          "latency_ms": 846,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -37208,7 +37215,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "131.174.114.240",
-          "latency_ms": 306,
+          "latency_ms": 835,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -37216,7 +37223,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "131.174.114.240",
-          "latency_ms": 399,
+          "latency_ms": 1065,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -37224,13 +37231,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "131.174.114.240",
-          "latency_ms": 395,
+          "latency_ms": 858,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:52.131Z",
+      "last_open_at": "2026-12-16T02:27:35.845Z",
       "consecutive_failures": 0,
       "country": {
         "code": "NL",
@@ -37244,7 +37251,7 @@
       "id": "translate-cornelcaba-com",
       "name": "translate.cornelcaba.com",
       "url": "https://translate.cornelcaba.com",
-      "checked_at": "2026-12-15T02:00:52.583Z",
+      "checked_at": "2026-12-16T02:27:37.679Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -37282,7 +37289,7 @@
         "skipped": null,
         "http_status": 400,
         "resolved_ip": "167.233.229.218",
-        "latency_ms": 478,
+        "latency_ms": 556,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -37291,7 +37298,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "167.233.229.218",
-          "latency_ms": 410,
+          "latency_ms": 545,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -37299,7 +37306,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "167.233.229.218",
-          "latency_ms": 389,
+          "latency_ms": 531,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -37307,7 +37314,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "167.233.229.218",
-          "latency_ms": 382,
+          "latency_ms": 551,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -37315,7 +37322,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "167.233.229.218",
-          "latency_ms": 521,
+          "latency_ms": 607,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -37323,7 +37330,7 @@
         "translate": {
           "http_status": 400,
           "resolved_ip": "167.233.229.218",
-          "latency_ms": 478,
+          "latency_ms": 556,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -37343,7 +37350,7 @@
       "id": "translate-daddelwerk-net",
       "name": "translate.daddelwerk.net",
       "url": "https://translate.daddelwerk.net",
-      "checked_at": "2026-12-15T02:00:53.391Z",
+      "checked_at": "2026-12-16T02:27:40.470Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -40175,7 +40182,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "87.106.235.127",
-        "latency_ms": 590,
+        "latency_ms": 657,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -40184,7 +40191,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "87.106.235.127",
-          "latency_ms": 514,
+          "latency_ms": 632,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -40192,7 +40199,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "87.106.235.127",
-          "latency_ms": 525,
+          "latency_ms": 602,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -40200,7 +40207,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "87.106.235.127",
-          "latency_ms": 421,
+          "latency_ms": 458,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -40208,7 +40215,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "87.106.235.127",
-          "latency_ms": 552,
+          "latency_ms": 632,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -40216,13 +40223,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "87.106.235.127",
-          "latency_ms": 590,
+          "latency_ms": 657,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:53.391Z",
+      "last_open_at": "2026-12-16T02:27:40.470Z",
       "consecutive_failures": 0,
       "country": {
         "code": "DE",
@@ -40236,7 +40243,7 @@
       "id": "translate-dinosite-net",
       "name": "translate.dinosite.net",
       "url": "https://translate.dinosite.net",
-      "checked_at": "2026-12-15T02:00:54.127Z",
+      "checked_at": "2026-12-16T02:27:40.874Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -43067,8 +43074,8 @@
         },
         "skipped": null,
         "http_status": 200,
-        "resolved_ip": "129.146.24.47",
-        "latency_ms": 416,
+        "resolved_ip": "129.213.28.98",
+        "latency_ms": 295,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -43076,24 +43083,24 @@
       "endpoints": {
         "health": {
           "http_status": 200,
-          "resolved_ip": "74.91.112.169",
-          "latency_ms": 139,
+          "resolved_ip": "129.146.24.47",
+          "latency_ms": 261,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "languages": {
           "http_status": 200,
-          "resolved_ip": "74.91.112.169",
-          "latency_ms": 125,
+          "resolved_ip": "129.146.24.47",
+          "latency_ms": 195,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "settings": {
           "http_status": 200,
-          "resolved_ip": "129.213.28.98",
-          "latency_ms": 60,
+          "resolved_ip": "74.91.112.169",
+          "latency_ms": 178,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -43101,35 +43108,35 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "74.91.112.169",
-          "latency_ms": 149,
+          "latency_ms": 237,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "translate": {
           "http_status": 200,
-          "resolved_ip": "129.146.24.47",
-          "latency_ms": 416,
+          "resolved_ip": "129.213.28.98",
+          "latency_ms": 295,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:54.127Z",
+      "last_open_at": "2026-12-16T02:27:40.874Z",
       "consecutive_failures": 0,
       "country": {
         "code": "US",
         "name": "United States",
-        "ip": "129.146.24.47",
+        "ip": "129.213.28.98",
         "source": "https://country.is",
-        "checked_at": "2026-12-15T02:01:12.403Z"
+        "checked_at": "2026-12-16T02:28:11.953Z"
       }
     },
     {
       "id": "translate-direitosdigitais-pt",
       "name": "translate.direitosdigitais.pt",
       "url": "https://translate.direitosdigitais.pt",
-      "checked_at": "2026-12-15T02:00:54.763Z",
+      "checked_at": "2026-12-16T02:27:42.042Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -45136,7 +45143,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "65.108.208.33",
-        "latency_ms": 379,
+        "latency_ms": 877,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -45145,7 +45152,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "65.108.208.33",
-          "latency_ms": 426,
+          "latency_ms": 792,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -45153,7 +45160,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "65.108.208.33",
-          "latency_ms": 309,
+          "latency_ms": 981,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -45161,7 +45168,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "65.108.208.33",
-          "latency_ms": 303,
+          "latency_ms": 568,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -45169,7 +45176,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "65.108.208.33",
-          "latency_ms": 399,
+          "latency_ms": 959,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -45177,13 +45184,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "65.108.208.33",
-          "latency_ms": 379,
+          "latency_ms": 877,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:54.763Z",
+      "last_open_at": "2026-12-16T02:27:42.042Z",
       "consecutive_failures": 0,
       "country": {
         "code": "FI",
@@ -45197,7 +45204,7 @@
       "id": "translate-ecotec-gp",
       "name": "translate.ecotec.gp",
       "url": "https://translate.ecotec.gp",
-      "checked_at": "2026-12-15T02:00:55.017Z",
+      "checked_at": "2026-12-16T02:27:43.453Z",
       "availability": "unreachable",
       "availability_reason": "DNS resolution failed on this checker (ENOTFOUND)",
       "down_check": {
@@ -45206,7 +45213,7 @@
           "health": {
             "http_status": null,
             "resolved_ip": null,
-            "latency_ms": 90,
+            "latency_ms": 444,
             "error": "dns_error",
             "error_code": "ENOTFOUND",
             "error_stage": "dns"
@@ -45214,7 +45221,7 @@
           "languages": {
             "http_status": null,
             "resolved_ip": null,
-            "latency_ms": 1,
+            "latency_ms": 353,
             "error": "dns_error",
             "error_code": "ENOTFOUND",
             "error_stage": "dns"
@@ -45222,7 +45229,7 @@
           "settings": {
             "http_status": null,
             "resolved_ip": null,
-            "latency_ms": 1,
+            "latency_ms": 446,
             "error": "dns_error",
             "error_code": "ENOTFOUND",
             "error_stage": "dns"
@@ -45230,7 +45237,7 @@
           "homepage": {
             "http_status": null,
             "resolved_ip": null,
-            "latency_ms": 1,
+            "latency_ms": 310,
             "error": "dns_error",
             "error_code": "ENOTFOUND",
             "error_stage": "dns"
@@ -45239,7 +45246,7 @@
         "confirmation": {
           "http_status": null,
           "resolved_ip": null,
-          "latency_ms": 1,
+          "latency_ms": 299,
           "error": "dns_error",
           "error_code": "ENOTFOUND",
           "error_stage": "dns"
@@ -45262,7 +45269,7 @@
         "health": {
           "http_status": null,
           "resolved_ip": null,
-          "latency_ms": 90,
+          "latency_ms": 444,
           "error": "dns_error",
           "error_code": "ENOTFOUND",
           "error_stage": "dns"
@@ -45270,7 +45277,7 @@
         "languages": {
           "http_status": null,
           "resolved_ip": null,
-          "latency_ms": 1,
+          "latency_ms": 299,
           "error": "dns_error",
           "error_code": "ENOTFOUND",
           "error_stage": "dns"
@@ -45278,7 +45285,7 @@
         "settings": {
           "http_status": null,
           "resolved_ip": null,
-          "latency_ms": 1,
+          "latency_ms": 446,
           "error": "dns_error",
           "error_code": "ENOTFOUND",
           "error_stage": "dns"
@@ -45286,7 +45293,7 @@
         "homepage": {
           "http_status": null,
           "resolved_ip": null,
-          "latency_ms": 1,
+          "latency_ms": 310,
           "error": "dns_error",
           "error_code": "ENOTFOUND",
           "error_stage": "dns"
@@ -45294,14 +45301,14 @@
         "translate": null
       },
       "last_open_at": "2026-12-02T02:52:23.285Z",
-      "consecutive_failures": 12,
+      "consecutive_failures": 13,
       "country": null
     },
     {
       "id": "translate-envs-net",
       "name": "translate.envs.net",
       "url": "https://translate.envs.net",
-      "checked_at": "2026-12-15T02:00:55.993Z",
+      "checked_at": "2026-12-16T02:27:46.220Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -48133,7 +48140,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "157.180.15.214",
-        "latency_ms": 417,
+        "latency_ms": 494,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -48142,7 +48149,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "157.180.15.214",
-          "latency_ms": 715,
+          "latency_ms": 699,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -48150,7 +48157,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "157.180.15.214",
-          "latency_ms": 399,
+          "latency_ms": 646,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -48158,7 +48165,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "157.180.15.214",
-          "latency_ms": 300,
+          "latency_ms": 485,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -48166,7 +48173,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "157.180.15.214",
-          "latency_ms": 411,
+          "latency_ms": 645,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -48174,13 +48181,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "157.180.15.214",
-          "latency_ms": 417,
+          "latency_ms": 494,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:55.993Z",
+      "last_open_at": "2026-12-16T02:27:46.220Z",
       "consecutive_failures": 0,
       "country": {
         "code": "FI",
@@ -48194,7 +48201,7 @@
       "id": "translate-filewave-com",
       "name": "translate.filewave.com",
       "url": "https://translate.filewave.com",
-      "checked_at": "2026-12-15T02:00:56.580Z",
+      "checked_at": "2026-12-16T02:27:47.304Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -51026,7 +51033,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "35.169.56.158",
-        "latency_ms": 11,
+        "latency_ms": 631,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -51035,7 +51042,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "35.169.56.158",
-          "latency_ms": 40,
+          "latency_ms": 223,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -51043,7 +51050,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "35.169.56.158",
-          "latency_ms": 12,
+          "latency_ms": 260,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -51051,7 +51058,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "35.169.56.158",
-          "latency_ms": 9,
+          "latency_ms": 210,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -51059,7 +51066,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "35.169.56.158",
-          "latency_ms": 16,
+          "latency_ms": 255,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -51067,13 +51074,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "35.169.56.158",
-          "latency_ms": 11,
+          "latency_ms": 631,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:56.580Z",
+      "last_open_at": "2026-12-16T02:27:47.304Z",
       "consecutive_failures": 0,
       "country": {
         "code": "US",
@@ -51087,7 +51094,7 @@
       "id": "translate-geobon-org",
       "name": "translate.geobon.org",
       "url": "https://translate.geobon.org",
-      "checked_at": "2026-12-15T02:00:56.668Z",
+      "checked_at": "2026-12-16T02:27:48.883Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -53909,7 +53916,7 @@
         "skipped": null,
         "http_status": 400,
         "resolved_ip": "139.177.198.20",
-        "latency_ms": 81,
+        "latency_ms": 238,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -53918,7 +53925,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "139.177.198.20",
-          "latency_ms": 176,
+          "latency_ms": 249,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -53926,7 +53933,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "139.177.198.20",
-          "latency_ms": 105,
+          "latency_ms": 292,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -53934,7 +53941,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "139.177.198.20",
-          "latency_ms": 90,
+          "latency_ms": 249,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -53942,7 +53949,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "139.177.198.20",
-          "latency_ms": 107,
+          "latency_ms": 282,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -53950,7 +53957,7 @@
         "translate": {
           "http_status": 400,
           "resolved_ip": "139.177.198.20",
-          "latency_ms": 81,
+          "latency_ms": 238,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -53970,7 +53977,7 @@
       "id": "translate-hagocloud-com",
       "name": "translate.hagocloud.com",
       "url": "https://translate.hagocloud.com",
-      "checked_at": "2026-12-15T02:00:57.110Z",
+      "checked_at": "2026-12-16T02:27:49.190Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -54057,7 +54064,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "109.199.107.174",
-        "latency_ms": 1406,
+        "latency_ms": 1404,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -54066,7 +54073,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "109.199.107.174",
-          "latency_ms": 337,
+          "latency_ms": 498,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -54074,7 +54081,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "109.199.107.174",
-          "latency_ms": 355,
+          "latency_ms": 549,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -54082,7 +54089,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "109.199.107.174",
-          "latency_ms": 282,
+          "latency_ms": 437,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -54090,7 +54097,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "109.199.107.174",
-          "latency_ms": 429,
+          "latency_ms": 722,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -54098,13 +54105,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "109.199.107.174",
-          "latency_ms": 1406,
+          "latency_ms": 1404,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:57.110Z",
+      "last_open_at": "2026-12-16T02:27:49.190Z",
       "consecutive_failures": 0,
       "country": {
         "code": "FR",
@@ -54118,7 +54125,7 @@
       "id": "translate-ignifi-eu",
       "name": "translate.ignifi.eu",
       "url": "https://translate.ignifi.eu",
-      "checked_at": "2026-12-15T02:00:57.228Z",
+      "checked_at": "2026-12-16T02:27:50.194Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -54222,7 +54229,7 @@
         "skipped": null,
         "http_status": 400,
         "resolved_ip": "95.216.172.115",
-        "latency_ms": 437,
+        "latency_ms": 659,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -54231,7 +54238,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "95.216.172.115",
-          "latency_ms": 591,
+          "latency_ms": 826,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -54239,7 +54246,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "95.216.172.115",
-          "latency_ms": 462,
+          "latency_ms": 660,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -54247,7 +54254,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "95.216.172.115",
-          "latency_ms": 415,
+          "latency_ms": 672,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -54255,7 +54262,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "95.216.172.115",
-          "latency_ms": 547,
+          "latency_ms": 874,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -54263,7 +54270,7 @@
         "translate": {
           "http_status": 400,
           "resolved_ip": "95.216.172.115",
-          "latency_ms": 437,
+          "latency_ms": 659,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -54283,7 +54290,7 @@
       "id": "translate-ilabhub-atc-gr",
       "name": "translate.ilabhub.atc.gr",
       "url": "https://translate.ilabhub.atc.gr",
-      "checked_at": "2026-12-15T02:00:58.236Z",
+      "checked_at": "2026-12-16T02:27:50.513Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -56907,7 +56914,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "95.217.172.14",
-        "latency_ms": 499,
+        "latency_ms": 954,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -56916,7 +56923,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "95.217.172.14",
-          "latency_ms": 493,
+          "latency_ms": 674,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -56924,7 +56931,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "95.217.172.14",
-          "latency_ms": 405,
+          "latency_ms": 826,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -56932,7 +56939,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "95.217.172.14",
-          "latency_ms": 415,
+          "latency_ms": 692,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -56940,7 +56947,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "95.217.172.14",
-          "latency_ms": 506,
+          "latency_ms": 851,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -56948,13 +56955,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "95.217.172.14",
-          "latency_ms": 499,
+          "latency_ms": 954,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:58.236Z",
+      "last_open_at": "2026-12-16T02:27:50.513Z",
       "consecutive_failures": 0,
       "country": {
         "code": "FI",
@@ -56968,7 +56975,7 @@
       "id": "translate-libregalaxy-org",
       "name": "translate.libregalaxy.org",
       "url": "https://translate.libregalaxy.org",
-      "checked_at": "2026-12-15T02:00:59.681Z",
+      "checked_at": "2026-12-16T02:27:52.800Z",
       "availability": "degraded",
       "availability_reason": "HTTP 404; API check incomplete",
       "down_check": null,
@@ -56989,7 +56996,7 @@
         "health": {
           "http_status": 404,
           "resolved_ip": "54.39.107.181",
-          "latency_ms": 116,
+          "latency_ms": 269,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -56997,7 +57004,7 @@
         "languages": {
           "http_status": 404,
           "resolved_ip": "54.39.107.181",
-          "latency_ms": 88,
+          "latency_ms": 270,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -57005,7 +57012,7 @@
         "settings": {
           "http_status": 404,
           "resolved_ip": "54.39.107.181",
-          "latency_ms": 84,
+          "latency_ms": 277,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -57013,7 +57020,7 @@
         "homepage": {
           "http_status": 404,
           "resolved_ip": "54.39.107.181",
-          "latency_ms": 77,
+          "latency_ms": 262,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -57021,7 +57028,7 @@
         "translate": null
       },
       "last_open_at": "2026-11-30T19:26:22.520Z",
-      "consecutive_failures": 13,
+      "consecutive_failures": 14,
       "country": {
         "code": "CA",
         "name": "Canada",
@@ -57034,7 +57041,7 @@
       "id": "translate-libresoftware-cloud",
       "name": "translate.libresoftware.cloud",
       "url": "https://translate.libresoftware.cloud",
-      "checked_at": "2026-12-15T02:00:59.920Z",
+      "checked_at": "2026-12-16T02:27:53.878Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -57096,7 +57103,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "141.95.170.164",
-        "latency_ms": 1122,
+        "latency_ms": 1697,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -57105,7 +57112,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "141.95.170.164",
-          "latency_ms": 336,
+          "latency_ms": 1257,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -57113,7 +57120,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "141.95.170.164",
-          "latency_ms": 304,
+          "latency_ms": 550,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -57121,7 +57128,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "141.95.170.164",
-          "latency_ms": 338,
+          "latency_ms": 538,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -57129,7 +57136,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "141.95.170.164",
-          "latency_ms": 436,
+          "latency_ms": 692,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -57137,13 +57144,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "141.95.170.164",
-          "latency_ms": 1122,
+          "latency_ms": 1697,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:00:59.920Z",
+      "last_open_at": "2026-12-16T02:27:53.878Z",
       "consecutive_failures": 0,
       "country": {
         "code": "FR",
@@ -57157,7 +57164,7 @@
       "id": "translate-mandello-com-br",
       "name": "translate.mandello.com.br",
       "url": "https://translate.mandello.com.br",
-      "checked_at": "2026-12-15T02:01:00.046Z",
+      "checked_at": "2026-12-16T02:27:53.885Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -59884,7 +59891,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "172.67.136.218",
-        "latency_ms": 453,
+        "latency_ms": 623,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -59893,15 +59900,15 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "104.21.94.142",
-          "latency_ms": 245,
+          "latency_ms": 365,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "languages": {
           "http_status": 200,
-          "resolved_ip": "172.67.136.218",
-          "latency_ms": 195,
+          "resolved_ip": "104.21.94.142",
+          "latency_ms": 220,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -59909,15 +59916,15 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "172.67.136.218",
-          "latency_ms": 220,
+          "latency_ms": 132,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "homepage": {
           "http_status": 200,
-          "resolved_ip": "172.67.136.218",
-          "latency_ms": 216,
+          "resolved_ip": "104.21.94.142",
+          "latency_ms": 273,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -59925,13 +59932,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "172.67.136.218",
-          "latency_ms": 453,
+          "latency_ms": 623,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:00.046Z",
+      "last_open_at": "2026-12-16T02:27:53.885Z",
       "consecutive_failures": 0,
       "country": null
     },
@@ -59939,7 +59946,7 @@
       "id": "translate-multed-com",
       "name": "translate.multed.com",
       "url": "https://translate.multed.com",
-      "checked_at": "2026-12-15T02:01:00.555Z",
+      "checked_at": "2026-12-16T02:27:54.512Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -60026,7 +60033,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "185.195.236.139",
-        "latency_ms": 3322,
+        "latency_ms": 1497,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -60035,7 +60042,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "185.195.236.139",
-          "latency_ms": 447,
+          "latency_ms": 604,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -60043,7 +60050,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "185.195.236.139",
-          "latency_ms": 437,
+          "latency_ms": 558,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -60051,7 +60058,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "185.195.236.139",
-          "latency_ms": 424,
+          "latency_ms": 569,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -60059,7 +60066,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "185.195.236.139",
-          "latency_ms": 680,
+          "latency_ms": 735,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -60067,13 +60074,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "185.195.236.139",
-          "latency_ms": 3322,
+          "latency_ms": 1497,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:00.555Z",
+      "last_open_at": "2026-12-16T02:27:54.512Z",
       "consecutive_failures": 0,
       "country": {
         "code": "SE",
@@ -60087,7 +60094,7 @@
       "id": "translate-myvoicecountscharitiesfoundation-org",
       "name": "translate.myvoicecountscharitiesfoundation.org",
       "url": "https://translate.myvoicecountscharitiesfoundation.org",
-      "checked_at": "2026-12-15T02:01:01.378Z",
+      "checked_at": "2026-12-16T02:27:55.499Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -60159,7 +60166,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "72.60.121.52",
-        "latency_ms": 112,
+        "latency_ms": 2551,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -60168,7 +60175,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "72.60.121.52",
-          "latency_ms": 503,
+          "latency_ms": 448,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -60176,7 +60183,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "72.60.121.52",
-          "latency_ms": 106,
+          "latency_ms": 320,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -60184,7 +60191,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "72.60.121.52",
-          "latency_ms": 75,
+          "latency_ms": 433,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -60192,7 +60199,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "72.60.121.52",
-          "latency_ms": 153,
+          "latency_ms": 425,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -60200,13 +60207,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "72.60.121.52",
-          "latency_ms": 112,
+          "latency_ms": 2551,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:01.378Z",
+      "last_open_at": "2026-12-16T02:27:55.499Z",
       "consecutive_failures": 0,
       "country": {
         "code": "US",
@@ -60220,7 +60227,7 @@
       "id": "translate-ondocker-cynapsis-de",
       "name": "translate.ondocker.cynapsis.de",
       "url": "https://translate.ondocker.cynapsis.de",
-      "checked_at": "2026-12-15T02:01:02.328Z",
+      "checked_at": "2026-12-16T02:27:58.475Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -63052,7 +63059,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "94.199.212.36",
-        "latency_ms": 759,
+        "latency_ms": 1041,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -63061,7 +63068,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "94.199.212.36",
-          "latency_ms": 428,
+          "latency_ms": 630,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -63069,7 +63076,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "94.199.212.36",
-          "latency_ms": 416,
+          "latency_ms": 621,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -63077,7 +63084,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "94.199.212.36",
-          "latency_ms": 315,
+          "latency_ms": 465,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -63085,7 +63092,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "94.199.212.36",
-          "latency_ms": 408,
+          "latency_ms": 760,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -63093,13 +63100,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "94.199.212.36",
-          "latency_ms": 759,
+          "latency_ms": 1041,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:02.328Z",
+      "last_open_at": "2026-12-16T02:27:58.475Z",
       "consecutive_failures": 0,
       "country": {
         "code": "DE",
@@ -63113,7 +63120,7 @@
       "id": "translate-orangc-net",
       "name": "translate.orangc.net",
       "url": "https://translate.orangc.net",
-      "checked_at": "2026-12-15T02:01:02.456Z",
+      "checked_at": "2026-12-16T02:27:58.612Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -65944,8 +65951,8 @@
         },
         "skipped": null,
         "http_status": 200,
-        "resolved_ip": "104.21.28.250",
-        "latency_ms": 456,
+        "resolved_ip": "172.67.147.237",
+        "latency_ms": 4756,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -65953,16 +65960,16 @@
       "endpoints": {
         "health": {
           "http_status": 200,
-          "resolved_ip": "104.21.28.250",
-          "latency_ms": 903,
+          "resolved_ip": "172.67.147.237",
+          "latency_ms": 614,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "languages": {
           "http_status": 200,
-          "resolved_ip": "104.21.28.250",
-          "latency_ms": 419,
+          "resolved_ip": "172.67.147.237",
+          "latency_ms": 607,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -65970,7 +65977,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "172.67.147.237",
-          "latency_ms": 440,
+          "latency_ms": 588,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -65978,21 +65985,21 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "172.67.147.237",
-          "latency_ms": 532,
+          "latency_ms": 315,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "translate": {
           "http_status": 200,
-          "resolved_ip": "104.21.28.250",
-          "latency_ms": 456,
+          "resolved_ip": "172.67.147.237",
+          "latency_ms": 4756,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:02.456Z",
+      "last_open_at": "2026-12-16T02:27:58.612Z",
       "consecutive_failures": 0,
       "country": null
     },
@@ -66000,7 +66007,7 @@
       "id": "translate-peculiar-florist",
       "name": "translate.peculiar.florist",
       "url": "https://translate.peculiar.florist",
-      "checked_at": "2026-12-15T02:01:04.655Z",
+      "checked_at": "2026-12-16T02:27:59.676Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -68832,7 +68839,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "176.31.27.170",
-        "latency_ms": 291,
+        "latency_ms": 970,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -68841,7 +68848,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "176.31.27.170",
-          "latency_ms": 364,
+          "latency_ms": 636,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -68849,7 +68856,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "176.31.27.170",
-          "latency_ms": 367,
+          "latency_ms": 584,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -68857,7 +68864,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "176.31.27.170",
-          "latency_ms": 276,
+          "latency_ms": 438,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -68865,7 +68872,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "176.31.27.170",
-          "latency_ms": 370,
+          "latency_ms": 595,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -68873,13 +68880,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "176.31.27.170",
-          "latency_ms": 291,
+          "latency_ms": 970,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:04.655Z",
+      "last_open_at": "2026-12-16T02:27:59.676Z",
       "consecutive_failures": 0,
       "country": {
         "code": "FR",
@@ -68893,7 +68900,7 @@
       "id": "translate-retzo-net",
       "name": "translate.retzo.net",
       "url": "https://translate.retzo.net",
-      "checked_at": "2026-12-15T02:01:05.206Z",
+      "checked_at": "2026-12-16T02:28:01.993Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -68941,7 +68948,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "116.203.155.119",
-        "latency_ms": 317,
+        "latency_ms": 1029,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -68950,7 +68957,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "116.203.155.119",
-          "latency_ms": 544,
+          "latency_ms": 857,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -68958,7 +68965,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "116.203.155.119",
-          "latency_ms": 317,
+          "latency_ms": 415,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -68966,7 +68973,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "116.203.155.119",
-          "latency_ms": 318,
+          "latency_ms": 414,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -68974,7 +68981,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "116.203.155.119",
-          "latency_ms": 415,
+          "latency_ms": 620,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -68982,13 +68989,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "116.203.155.119",
-          "latency_ms": 317,
+          "latency_ms": 1029,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:05.206Z",
+      "last_open_at": "2026-12-16T02:28:01.993Z",
       "consecutive_failures": 0,
       "country": {
         "code": "DE",
@@ -69002,7 +69009,7 @@
       "id": "translate-sendbazar-net",
       "name": "translate.sendbazar.net",
       "url": "https://translate.sendbazar.net",
-      "checked_at": "2026-12-15T02:01:05.865Z",
+      "checked_at": "2026-12-16T02:28:02.901Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -69074,7 +69081,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "82.25.118.169",
-        "latency_ms": 299,
+        "latency_ms": 525,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -69083,7 +69090,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "82.25.118.169",
-          "latency_ms": 304,
+          "latency_ms": 510,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -69091,7 +69098,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "82.25.118.169",
-          "latency_ms": 246,
+          "latency_ms": 427,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -69099,7 +69106,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "82.25.118.169",
-          "latency_ms": 259,
+          "latency_ms": 524,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -69107,7 +69114,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "82.25.118.169",
-          "latency_ms": 512,
+          "latency_ms": 929,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -69115,13 +69122,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "82.25.118.169",
-          "latency_ms": 299,
+          "latency_ms": 525,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:05.865Z",
+      "last_open_at": "2026-12-16T02:28:02.901Z",
       "consecutive_failures": 0,
       "country": {
         "code": "FR",
@@ -69135,7 +69142,7 @@
       "id": "translate-splidex-com",
       "name": "translate.splidex.com",
       "url": "https://translate.splidex.com",
-      "checked_at": "2026-12-15T02:01:06.324Z",
+      "checked_at": "2026-12-16T02:28:05.329Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -71967,7 +71974,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "104.21.31.124",
-        "latency_ms": 832,
+        "latency_ms": 952,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -71976,7 +71983,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "104.21.31.124",
-          "latency_ms": 567,
+          "latency_ms": 447,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -71984,7 +71991,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "104.21.31.124",
-          "latency_ms": 424,
+          "latency_ms": 210,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -71992,7 +71999,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "172.67.176.131",
-          "latency_ms": 466,
+          "latency_ms": 193,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -72000,7 +72007,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "172.67.176.131",
-          "latency_ms": 449,
+          "latency_ms": 317,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -72008,13 +72015,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "104.21.31.124",
-          "latency_ms": 832,
+          "latency_ms": 952,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:06.324Z",
+      "last_open_at": "2026-12-16T02:28:05.329Z",
       "consecutive_failures": 0,
       "country": null
     },
@@ -72022,7 +72029,7 @@
       "id": "translate-tedomum-fr",
       "name": "translate.tedomum.fr",
       "url": "https://translate.tedomum.fr",
-      "checked_at": "2026-12-15T02:01:07.118Z",
+      "checked_at": "2026-12-16T02:28:05.493Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -74853,8 +74860,8 @@
         },
         "skipped": null,
         "http_status": 200,
-        "resolved_ip": "51.159.189.74",
-        "latency_ms": 593,
+        "resolved_ip": "163.172.185.142",
+        "latency_ms": 1311,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -74862,8 +74869,8 @@
       "endpoints": {
         "health": {
           "http_status": 200,
-          "resolved_ip": "51.159.189.74",
-          "latency_ms": 545,
+          "resolved_ip": "163.172.185.142",
+          "latency_ms": 708,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -74871,15 +74878,15 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "163.172.185.142",
-          "latency_ms": 479,
+          "latency_ms": 719,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "settings": {
           "http_status": 200,
-          "resolved_ip": "163.172.185.142",
-          "latency_ms": 359,
+          "resolved_ip": "51.159.189.74",
+          "latency_ms": 466,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -74887,35 +74894,35 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "51.159.189.74",
-          "latency_ms": 438,
+          "latency_ms": 612,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "translate": {
           "http_status": 200,
-          "resolved_ip": "51.159.189.74",
-          "latency_ms": 593,
+          "resolved_ip": "163.172.185.142",
+          "latency_ms": 1311,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:07.118Z",
+      "last_open_at": "2026-12-16T02:28:05.493Z",
       "consecutive_failures": 0,
       "country": {
         "code": "FR",
         "name": "France",
-        "ip": "51.159.189.74",
+        "ip": "163.172.185.142",
         "source": "https://country.is",
-        "checked_at": "2026-12-11T23:42:23.460Z"
+        "checked_at": "2026-12-16T02:28:11.953Z"
       }
     },
     {
       "id": "translate-tedomum-net",
       "name": "translate.tedomum.net",
       "url": "https://translate.tedomum.net",
-      "checked_at": "2026-12-15T02:01:07.484Z",
+      "checked_at": "2026-12-16T02:28:05.817Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -77746,8 +77753,8 @@
         },
         "skipped": null,
         "http_status": 200,
-        "resolved_ip": "51.159.189.74",
-        "latency_ms": 720,
+        "resolved_ip": "163.172.185.142",
+        "latency_ms": 1424,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -77756,23 +77763,23 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "51.159.189.74",
-          "latency_ms": 542,
+          "latency_ms": 715,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "languages": {
           "http_status": 200,
-          "resolved_ip": "163.172.185.142",
-          "latency_ms": 475,
+          "resolved_ip": "51.159.189.74",
+          "latency_ms": 624,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "settings": {
           "http_status": 200,
-          "resolved_ip": "51.159.189.74",
-          "latency_ms": 334,
+          "resolved_ip": "163.172.185.142",
+          "latency_ms": 564,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -77780,35 +77787,35 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "163.172.185.142",
-          "latency_ms": 475,
+          "latency_ms": 665,
           "error": null,
           "error_code": null,
           "error_stage": null
         },
         "translate": {
           "http_status": 200,
-          "resolved_ip": "51.159.189.74",
-          "latency_ms": 720,
+          "resolved_ip": "163.172.185.142",
+          "latency_ms": 1424,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:07.484Z",
+      "last_open_at": "2026-12-16T02:28:05.817Z",
       "consecutive_failures": 0,
       "country": {
         "code": "FR",
         "name": "France",
-        "ip": "51.159.189.74",
+        "ip": "163.172.185.142",
         "source": "https://country.is",
-        "checked_at": "2026-12-11T23:42:23.460Z"
+        "checked_at": "2026-12-16T02:28:11.953Z"
       }
     },
     {
       "id": "translate-vnuchkov-su",
       "name": "translate.vnuchkov.su",
       "url": "https://translate.vnuchkov.su",
-      "checked_at": "2026-12-15T02:01:09.061Z",
+      "checked_at": "2026-12-16T02:28:07.449Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -80640,7 +80647,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "91.219.58.154",
-        "latency_ms": 662,
+        "latency_ms": 1068,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -80649,7 +80656,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "91.219.58.154",
-          "latency_ms": 1092,
+          "latency_ms": 836,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -80657,7 +80664,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "91.219.58.154",
-          "latency_ms": 574,
+          "latency_ms": 926,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -80665,7 +80672,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "91.219.58.154",
-          "latency_ms": 437,
+          "latency_ms": 728,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -80673,7 +80680,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "91.219.58.154",
-          "latency_ms": 576,
+          "latency_ms": 945,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -80681,13 +80688,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "91.219.58.154",
-          "latency_ms": 662,
+          "latency_ms": 1068,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:09.061Z",
+      "last_open_at": "2026-12-16T02:28:07.449Z",
       "consecutive_failures": 0,
       "country": {
         "code": "RU",
@@ -80701,7 +80708,7 @@
       "id": "translate-wasyaco-com",
       "name": "translate.wasyaco.com",
       "url": "https://translate.wasyaco.com",
-      "checked_at": "2026-12-15T02:01:09.533Z",
+      "checked_at": "2026-12-16T02:28:09.310Z",
       "availability": "online",
       "availability_reason": null,
       "down_check": null,
@@ -80773,7 +80780,7 @@
         "skipped": null,
         "http_status": 200,
         "resolved_ip": "143.110.128.222",
-        "latency_ms": 1233,
+        "latency_ms": 822,
         "error": null,
         "error_code": null,
         "error_stage": null
@@ -80782,7 +80789,7 @@
         "health": {
           "http_status": 200,
           "resolved_ip": "143.110.128.222",
-          "latency_ms": 301,
+          "latency_ms": 128,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -80790,7 +80797,7 @@
         "languages": {
           "http_status": 200,
           "resolved_ip": "143.110.128.222",
-          "latency_ms": 361,
+          "latency_ms": 202,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -80798,7 +80805,7 @@
         "settings": {
           "http_status": 200,
           "resolved_ip": "143.110.128.222",
-          "latency_ms": 266,
+          "latency_ms": 99,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -80806,7 +80813,7 @@
         "homepage": {
           "http_status": 200,
           "resolved_ip": "143.110.128.222",
-          "latency_ms": 349,
+          "latency_ms": 131,
           "error": null,
           "error_code": null,
           "error_stage": null
@@ -80814,13 +80821,13 @@
         "translate": {
           "http_status": 200,
           "resolved_ip": "143.110.128.222",
-          "latency_ms": 1233,
+          "latency_ms": 822,
           "error": null,
           "error_code": null,
           "error_stage": null
         }
       },
-      "last_open_at": "2026-12-15T02:01:09.533Z",
+      "last_open_at": "2026-12-16T02:28:09.310Z",
       "consecutive_failures": 0,
       "country": {
         "code": "US",
