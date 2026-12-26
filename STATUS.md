@@ -1,6 +1,6 @@
 # Instance status
 
-Last check: **2026-12-25T14:00:22.868Z** (UTC).
+Last check: **2026-12-26T13:22:21.207Z** (UTC).
 
 “Open” means a small anonymous API translation succeeded at that time. Reachability is not permission for unlimited use.
 
